@@ -1,0 +1,287 @@
+/* Cinematic Winter palette — color-only layer. Images, videos, layout and motion are intentionally untouched. */
+:root {
+  --color-snow-cream: #F3DCD5;
+  --color-winter-blue: #5C6CA0;
+  --color-twilight-lavender: #A2A1D5;
+  --color-lantern-gold: #F8D0AD;
+  --color-forest-pine: #243D3A;
+  --color-cranberry: #9C3448;
+  --color-warm-wood: #80513C;
+  --color-midnight-ink: #293348;
+
+  --winter-night: #293348;
+  --winter-deep: #243D3A;
+  --winter-ink: #293348;
+  --winter-slate: #59627D;
+  --winter-blue: #5C6CA0;
+  --winter-frost: #F3DCD5;
+  --winter-pale: #FBF5F2;
+  --winter-line: #D8C9D0;
+  --winter-white: #FFFFFF;
+
+  --v20-cream: #F3DCD5;
+  --v20-paper: #FFFFFF;
+  --v20-white: #FFFFFF;
+  --v20-ink: #293348;
+  --v20-muted: #626B83;
+  --v20-orange: #F8D0AD;
+  --v20-orange-deep: #80513C;
+  --v20-green: #243D3A;
+  --v20-green-bright: #5C6CA0;
+  --v20-green-soft: #EAE8F5;
+  --v20-yellow: #F8D0AD;
+  --v20-line: rgba(92,108,160,.22);
+  --v20-shadow: 0 18px 46px rgba(41,51,72,.10);
+
+  --v21-pink: #A2A1D5;
+  --v21-pink-soft: #EAE8F5;
+  --v21-pink-pale: #F8F5FA;
+  --v22-pink: #A2A1D5;
+  --v22-orange: #F8D0AD;
+  --v22-ink: #293348;
+  --v23-pink: #A2A1D5;
+  --v23-orange: #F8D0AD;
+  --v23-green: #243D3A;
+  --v23-ink: #293348;
+  --v24-pink: #A2A1D5;
+  --v24-orange: #F8D0AD;
+  --v24-green: #243D3A;
+  --v24-ink: #293348;
+  --v25-pink: #A2A1D5;
+  --v25-orange: #F8D0AD;
+  --v25-ink: #293348;
+  --v27-pink: #EAE8F5;
+}
+
+html { background: #5C6CA0 !important; }
+body {
+  color: #293348 !important;
+  background: linear-gradient(160deg, #A2A1D5 0%, #5C6CA0 54%, #243D3A 100%) !important;
+}
+::selection { background: #F8D0AD !important; color: #293348 !important; }
+
+/* Navigation */
+.topbar {
+  background: rgba(243,220,213,.96) !important;
+  border-color: rgba(92,108,160,.24) !important;
+  box-shadow: 0 10px 38px rgba(41,51,72,.10) !important;
+}
+.topbar, .topbar .logo, .topbar nav a { color: #293348 !important; }
+.topbar nav a:hover, .topbar nav a:focus-visible {
+  color: #293348 !important; background: #EAE8F5 !important;
+}
+.topbar .mini-cta, .topbar .mini-cta:hover, .topbar .mini-cta:focus-visible {
+  color: #293348 !important; background: #F8D0AD !important; border-color: #F8D0AD !important;
+}
+
+/* Hero: cinematic blue-to-ink gradient with warm lantern accents */
+.hero {
+  color: #FFFFFF !important;
+  background: radial-gradient(ellipse at 78% 16%, rgba(248,208,173,.22), transparent 42%),
+              linear-gradient(120deg, #293348 0%, #5C6CA0 58%, #243D3A 100%) !important;
+  border-color: rgba(248,208,173,.32) !important;
+  box-shadow: 0 26px 65px rgba(41,51,72,.22) !important;
+}
+.hero h1, .hero h1 strong { color: #FFFFFF !important; }
+.hero h1 span { color: #F8D0AD !important; text-shadow: 0 0 28px rgba(248,208,173,.22) !important; }
+.hero .lead { color: #F3DCD5 !important; border-left-color: #F8D0AD !important; }
+.season-line { color: #F3DCD5 !important; border-color: rgba(243,220,213,.38) !important; background: rgba(41,51,72,.30) !important; }
+.season-line em, .hero-copy .frost-label { color: #F8D0AD !important; }
+
+/* Intro and five learning steps: warm snow surfaces with lavender alternation */
+.intro, .step.section {
+  color: #293348 !important;
+  border-color: rgba(92,108,160,.24) !important;
+  box-shadow: 0 12px 38px rgba(41,51,72,.08) !important;
+}
+.intro, .step-two, .step-four {
+  background: linear-gradient(155deg, #FFFFFF 0%, #F3DCD5 100%) !important;
+}
+.step-one, .step-three, .step-five {
+  background: linear-gradient(150deg, #F8F5FA 0%, #EAE8F5 100%) !important;
+}
+.intro h2, .intro h3, .step-title h2, .step h3, .step h4,
+.step p, .step li, .step .explain, .step .big-text,
+.step .prompt p, .step .note p, .step .warning p {
+  color: #293348 !important;
+}
+.intro h2 mark { color: #80513C !important; background: #F8D0AD !important; }
+.step-badge, .step.rust .step-badge, .step.olive .step-badge, .step-five .step-badge {
+  color: #5C6CA0 !important; background: rgba(255,255,255,.86) !important;
+  border-color: #A2A1D5 !important;
+}
+.step-badge small, .step-badge strong { color: #5C6CA0 !important; }
+.step-title .kicker, .step .kicker { color: #9C3448 !important; }
+.step-head { border-bottom-color: rgba(92,108,160,.24) !important; }
+.step-icon-3d, .step .step-icon-3d {
+  background-color: #EAE8F5 !important; border-color: #C7C4E4 !important;
+}
+.what, .note, .prompt, .warning, .voice-conclusion, .service-list article,
+.money-grid article, .frames-row {
+  color: #293348 !important; background: rgba(255,255,255,.92) !important;
+  border-color: rgba(92,108,160,.20) !important;
+}
+.what p, .note p, .prompt p, .warning p, .voice-conclusion p { color: #293348 !important; }
+
+/* Tool links and small controls */
+.step .tool-pills a, .step .tool-pills a:not(:hover):not(:focus-visible),
+.step-five .tool-pills a, .step-five .tool-pills a:hover,
+.step-five .tool-pills a:focus-visible {
+  color: #5C6CA0 !important; background: #FFFFFF !important;
+  border-color: rgba(92,108,160,.32) !important;
+}
+.step .tool-pills a:hover, .step .tool-pills a:focus-visible {
+  color: #FFFFFF !important; background: #5C6CA0 !important; border-color: #5C6CA0 !important;
+}
+.step a.inline-tool, .step .AIBox-access a, .step .AIBox-link { color: #5C6CA0 !important; }
+.step a.inline-tool:hover, .step .AIBox-access a:hover { color: #9C3448 !important; }
+
+/* Styles gallery: dark cinematic panel, porcelain cards */
+.styles-section {
+  color: #FFFFFF !important;
+  background: linear-gradient(140deg, #293348 0%, #5C6CA0 65%, #243D3A 100%) !important;
+  border-color: rgba(248,208,173,.30) !important;
+}
+.styles-section .styles-heading h2, .styles-section .kicker,
+.styles-section .styles-reading > p { color: #FFFFFF !important; }
+.styles-reading .style-choice {
+  color: #F3DCD5 !important; background: rgba(36,61,58,.78) !important;
+  border-color: rgba(248,208,173,.24) !important;
+}
+.styles-reading .style-choice p, .styles-reading .style-choice span:last-child { color: #F3DCD5 !important; }
+.style-choice b { color: #F8D0AD !important; }
+.style-card {
+  color: #293348 !important; background: #F3DCD5 !important;
+  border-color: rgba(162,161,213,.60) !important;
+  box-shadow: 0 15px 36px rgba(41,51,72,.14) !important;
+}
+.style-card h3, .style-card p, .style-card small { color: #293348 !important; }
+.style-card .style-number { color: #5C6CA0 !important; }
+.styles-section .styles-toggle, .styles-section .styles-toggle:hover,
+.styles-section .styles-toggle:focus-visible {
+  color: #293348 !important; background: #F8D0AD !important; border-color: #F8D0AD !important;
+}
+
+/* Monetization: evergreen section and warm cream cards */
+.money.section {
+  color: #F3DCD5 !important;
+  background: linear-gradient(145deg, #243D3A 0%, #293348 100%) !important;
+  border-color: rgba(248,208,173,.30) !important;
+}
+.money-heading h2, .money-heading p, .money > .explain { color: #F3DCD5 !important; }
+.money .money-grid article {
+  color: #293348 !important; background: #F3DCD5 !important;
+  border-color: rgba(248,208,173,.40) !important;
+}
+.money .money-grid article h3, .money .money-grid article p { color: #293348 !important; }
+.money .money-grid article > b { color: #293348 !important; background: #F8D0AD !important; }
+.money > .explain { background: rgba(255,255,255,.10) !important; border-color: rgba(243,220,213,.22) !important; }
+
+/* Full-course CTA and footer */
+.finale {
+  color: #F3DCD5 !important;
+  background: linear-gradient(135deg, #243D3A 0%, #293348 58%, #5C6CA0 100%) !important;
+  border-color: rgba(248,208,173,.32) !important;
+}
+.finale .final-copy, .finale .final-lead, .finale .kicker { color: #F3DCD5 !important; }
+.finale .course-card {
+  color: #293348 !important; background: linear-gradient(145deg, #FFFFFF 0%, #F3DCD5 100%) !important;
+  border-color: rgba(248,208,173,.72) !important;
+}
+.finale .course-card h3, .finale .course-card p { color: #293348 !important; }
+.finale .course-card h3 strong, .finale .kicker { color: #9C3448 !important; }
+footer {
+  color: #F3DCD5 !important; background: #243D3A !important;
+  border-color: rgba(248,208,173,.24) !important;
+}
+footer p, footer span, footer a, footer .logo { color: #F3DCD5 !important; }
+footer a:hover { color: #F8D0AD !important; }
+
+/* Conversion buttons */
+.button.telegram, .final-question-btn, .mini-cta,
+.course-cta, .finale .button, .finale a.cta {
+  color: #293348 !important; background: #F8D0AD !important; border-color: #F8D0AD !important;
+}
+.button.telegram:hover, .final-question-btn:hover, .course-cta:hover,
+.finale .button:hover, .finale a.cta:hover {
+  color: #293348 !important; background: #E9B987 !important; border-color: #E9B987 !important;
+}
+
+/* Focus remains visible and consistent with the new palette. */
+a:focus-visible, button:focus-visible { outline-color: #9C3448 !important; }
+
+
+/* Step 02: show only the user's AI BOX referral links */
+.step-two .tool-pills {
+  display: none !important;
+}
+.step-two .step-tools .AIBox-access a {
+  text-decoration: underline !important;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+
+/* Cinematic Winter: framed key rule in the animation styles section */
+.section.warning > b {
+  display: block !important;
+  margin-top: 24px !important;
+  padding: 20px 24px !important;
+  border: 1.5px solid #A2A1D5 !important;
+  border-left: 5px solid #5C6CA0 !important;
+  border-radius: 16px !important;
+  background: linear-gradient(135deg, rgba(248, 208, 173, .24), rgba(162, 161, 213, .16)) !important;
+  color: #293348 !important;
+  box-shadow: 0 6px 20px rgba(41, 51, 72, .08) !important;
+}
+.section.warning > b,
+.section.warning > b span {
+  color: #293348 !important;
+}
+@media (max-width: 640px) {
+  .section.warning > b {
+    padding: 16px 18px !important;
+  }
+}
+
+
+/* Club CTA: make the continuation label an unmistakable clickable button. */
+.final-copy a.club-cta {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 0 22px !important;
+  padding: 13px 22px 14px !important;
+  border: 1.5px solid #F8D0AD !important;
+  border-radius: 999px !important;
+  background: linear-gradient(135deg, #F8D0AD 0%, #FFE8CF 52%, #E9B987 100%) !important;
+  color: #293348 !important;
+  font-size: 13px !important;
+  font-weight: 800 !important;
+  line-height: 1.25 !important;
+  letter-spacing: .09em !important;
+  text-decoration: none !important;
+  text-shadow: none !important;
+  box-shadow: 0 5px 18px rgba(248, 208, 173, .30), inset 0 1px 0 rgba(255,255,255,.72) !important;
+  cursor: pointer;
+  transition: transform .2s ease, box-shadow .2s ease, background .2s ease !important;
+}
+.final-copy a.club-cta::before,
+.final-copy a.club-cta::after { content: none !important; display: none !important; }
+.final-copy a.club-cta:hover {
+  color: #293348 !important;
+  background: linear-gradient(135deg, #FFE8CF 0%, #F8D0AD 55%, #E9B987 100%) !important;
+  box-shadow: 0 8px 24px rgba(248, 208, 173, .48), 0 0 0 4px rgba(248, 208, 173, .13) !important;
+  transform: translateY(-2px);
+}
+.final-copy a.club-cta:focus-visible {
+  outline: 3px solid #A2A1D5;
+  outline-offset: 4px;
+}
+.final-copy a.club-cta span { font-size: 17px; line-height: 1; }
+@media (max-width: 600px) {
+  .final-copy a.club-cta { font-size: 11px !important; padding: 12px 16px !important; letter-spacing: .06em !important; }
+}

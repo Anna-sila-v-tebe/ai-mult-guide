@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="440" viewBox="0 0 440 440">
+<defs>
+  <g id="crystal" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="1.15" d="M0 -43 V43 M-37 -21.5 L37 21.5 M-37 21.5 L37 -21.5"/>
+    <path stroke-width=".95" d="M0 -29 L-8 -21 M0 -29 L8 -21 M0 -14 L-6 -8 M0 -14 L6 -8 M0 14 L-6 8 M0 14 L6 8 M0 29 L-8 21 M0 29 L8 21
+      M-25 -14 L-24 -3 M-25 -14 L-13 -13 M-12 -7 L-11 3 M-12 -7 L-2 -6
+      M25 14 L24 3 M25 14 L13 13 M12 7 L11 -3 M12 7 L2 6
+      M-25 14 L-13 13 M-25 14 L-24 3 M-12 7 L-2 6 M-12 7 L-11 -3
+      M25 -14 L13 -13 M25 -14 L24 -3 M12 -7 L2 -6 M12 -7 L11 3"/>
+    <circle cx="0" cy="0" r="2.1" fill="#ffffff" stroke="none"/>
+  </g>
+</defs>
+<g opacity=".58">
+  <use href="#crystal" transform="translate(75 70) scale(1.05)"/>
+  <use href="#crystal" transform="translate(225 55) scale(.58)"/>
+  <use href="#crystal" transform="translate(365 105) scale(.82)"/>
+  <use href="#crystal" transform="translate(155 230) scale(.72)"/>
+  <use href="#crystal" transform="translate(330 285) scale(1.08)"/>
+  <use href="#crystal" transform="translate(65 375) scale(.55)"/>
+  <use href="#crystal" transform="translate(230 405) scale(.9)"/>
+  <use href="#crystal" transform="translate(405 420) scale(.48)"/>
+</g>
+</svg>

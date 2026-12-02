@@ -1,0 +1,338 @@
+:root {
+  --v22-pink: #ff2970;
+  --v22-orange: #ff905a;
+  --v22-ink: #171713;
+  --v22-paper: #fffaf1;
+}
+
+/* CTA hover states: always high contrast, never green-on-green. */
+.mini-cta:hover,
+.mini-cta:focus-visible {
+  color: #fff !important;
+  background: var(--v22-ink) !important;
+  border-color: var(--v22-ink) !important;
+}
+
+.mini-cta:hover svg,
+.mini-cta:focus-visible svg {
+  fill: #fff !important;
+}
+
+.button.telegram:hover,
+.button.telegram:focus-visible {
+  color: var(--v22-ink) !important;
+  background: #fff !important;
+  border-color: #fff !important;
+}
+
+.button.telegram:hover svg,
+.button.telegram:focus-visible svg {
+  fill: var(--v22-ink) !important;
+}
+
+/* Step headers and icons. */
+.step-one {
+  border: 3px solid var(--v22-ink) !important;
+  box-shadow: 8px 8px 0 var(--v22-pink) !important;
+}
+
+.step-head {
+  grid-template-columns: 68px 48px minmax(0, 1fr) minmax(280px, .7fr) !important;
+  gap: 18px !important;
+  margin-bottom: 34px !important;
+}
+
+.step-icon-3d {
+  width: 46px !important;
+  height: 46px !important;
+  border: 1.5px solid var(--v22-pink) !important;
+  border-radius: 13px !important;
+  background: rgba(255,255,255,.72) !important;
+}
+
+.step-icon-3d::before {
+  width: 22px !important;
+  height: 22px !important;
+  background: var(--v22-pink) !important;
+}
+
+.icon-0::before {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Zm0 0v6h6M8 14h5M8 18h3M15.5 17.5l4-4 1 1-4 4-2 .5.5-2Z' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") !important;
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Zm0 0v6h6M8 14h5M8 18h3M15.5 17.5l4-4 1 1-4 4-2 .5.5-2Z' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") !important;
+}
+
+/* Flat original pink pictograms, without circles. */
+.context-icon,
+.style-choice .context-icon,
+.benefit-grid .context-icon {
+  width: 34px !important;
+  height: 34px !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+}
+
+.context-icon::before {
+  width: 28px !important;
+  height: 28px !important;
+  background: var(--v22-pink) !important;
+}
+
+/* One handwritten number system throughout the landing. */
+.step-badge,
+.timeline span,
+.money-grid article > b,
+.style-card .style-number {
+  color: var(--v22-ink) !important;
+  background: transparent !important;
+  border: 2px solid var(--v22-pink) !important;
+  font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive !important;
+  font-style: italic !important;
+  font-weight: 650 !important;
+  letter-spacing: 0 !important;
+}
+
+.step-badge {
+  width: 68px !important;
+  height: 68px !important;
+}
+
+.step-badge small,
+.step-badge strong,
+.step.olive .step-badge,
+.step-five .step-badge {
+  color: var(--v22-ink) !important;
+  font-family: inherit !important;
+}
+
+.step-five .step-badge {
+  border-color: var(--v22-pink) !important;
+}
+
+.step-badge strong {
+  font-size: 23px !important;
+}
+
+.style-card .style-number {
+  font-size: 18px !important;
+}
+
+/* Compact, consistent outcome blocks. */
+.outcome,
+.step .outcome,
+.step.rust .outcome,
+.step.olive .outcome {
+  display: flex !important;
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+  gap: 7px !important;
+  margin: 24px 0 0 !important;
+  padding: 20px 24px !important;
+  color: var(--v22-ink) !important;
+  background: #fff !important;
+  border: 1.5px solid var(--v22-ink) !important;
+  border-radius: 18px !important;
+  text-align: left !important;
+}
+
+.outcome b,
+.outcome span,
+.step .outcome b,
+.step .outcome span,
+.step.rust .outcome b,
+.step.rust .outcome span,
+.step.olive .outcome b,
+.step.olive .outcome span {
+  margin: 0 !important;
+  color: var(--v22-ink) !important;
+  font-family: var(--v20-font) !important;
+  font-size: 18px !important;
+  line-height: 1.45 !important;
+  text-align: left !important;
+}
+
+.outcome b {
+  flex: 0 0 auto !important;
+  font-weight: 800 !important;
+}
+
+/* Shorter rhythm between the styles introduction and cards. */
+.styles-section .styles-intro {
+  padding-bottom: 28px !important;
+}
+
+.styles-section .style-list.section {
+  gap: 14px !important;
+  padding-top: 12px !important;
+}
+
+.style-card {
+  gap: 24px !important;
+  padding: 22px !important;
+}
+
+.styles-section .warning {
+  margin-top: 10px !important;
+}
+
+.styles-reading {
+  gap: 16px !important;
+}
+
+/* Links remain legible against each section background. */
+.step:not(.olive) .tool-pills a:hover,
+.step:not(.olive) .tool-pills a:focus-visible,
+.step-five .tool-pills a:hover,
+.step-five .tool-pills a:focus-visible {
+  color: var(--v22-ink) !important;
+  background: #fff !important;
+  border-color: #fff !important;
+}
+
+.step.olive .tool-pills a:hover,
+.step.olive .tool-pills a:focus-visible {
+  color: #fff !important;
+  background: var(--v22-ink) !important;
+  border-color: var(--v22-ink) !important;
+}
+
+.step.rust .inline-tool:hover,
+.step.rust .inline-tool:focus-visible {
+  color: #fff !important;
+}
+
+.step:not(.rust):not(.olive) .inline-tool:hover,
+.step:not(.rust):not(.olive) .inline-tool:focus-visible {
+  color: var(--v20-green) !important;
+}
+
+.step.olive .inline-tool:hover,
+.step.olive .inline-tool:focus-visible {
+  color: #fff !important;
+}
+
+/* The completion line stays readable on orange. */
+.montage-copy .done {
+  display: block !important;
+  margin-top: 20px !important;
+  padding: 15px 18px !important;
+  color: var(--v22-ink) !important;
+  background: transparent !important;
+  border: 2px solid var(--v22-ink) !important;
+  border-radius: 16px !important;
+  font-size: 24px !important;
+  font-weight: 750 !important;
+}
+
+.final-copy > p.course-note:not(.kicker):not(.subscribe-line) {
+  color: var(--v22-pink) !important;
+  font-weight: 800 !important;
+}
+
+.final-copy .course-note a {
+  color: #fff !important;
+  font-weight: 850 !important;
+  text-decoration-thickness: 2px !important;
+}
+
+.final-copy .course-note a:hover,
+.final-copy .course-note a:focus-visible {
+  color: var(--v22-pink) !important;
+}
+
+/* Small flat autumn details stay at the free outer edges. */
+.intro,
+.step,
+.styles-intro,
+.money,
+.finale > .section {
+  position: relative !important;
+}
+
+.autumn-edge {
+  position: absolute !important;
+  z-index: 0 !important;
+  display: block !important;
+  width: 84px !important;
+  height: auto !important;
+  pointer-events: none !important;
+  user-select: none !important;
+  opacity: .9 !important;
+}
+
+.intro > :not(.autumn-edge),
+.step > :not(.autumn-edge),
+.styles-intro > :not(.autumn-edge),
+.money > :not(.autumn-edge),
+.finale > .section > :not(.autumn-edge) {
+  position: relative !important;
+  z-index: 1 !important;
+}
+
+.edge-intro { right: 12px !important; top: 36px !important; transform: rotate(10deg) !important; }
+.edge-step-one { left: 8px !important; bottom: 24px !important; width: 92px !important; transform: rotate(-8deg) !important; }
+.edge-step-two { right: 12px !important; top: 48% !important; width: 76px !important; transform: rotate(8deg) !important; }
+.edge-styles { right: 10px !important; top: 18px !important; width: 72px !important; transform: rotate(-12deg) !important; }
+.edge-money { right: 14px !important; bottom: 24px !important; width: 88px !important; }
+.edge-finale { left: 12px !important; bottom: 18px !important; width: 72px !important; transform: rotate(-8deg) !important; }
+
+/* Retire the old isolated 3D acorn placements. */
+.acorn-decor {
+  display: none !important;
+}
+
+@media (max-width: 760px) {
+  .step-one {
+    box-shadow: 5px 5px 0 var(--v22-pink) !important;
+  }
+
+  .step-head {
+    grid-template-columns: 60px 42px minmax(0, 1fr) !important;
+    gap: 10px !important;
+    margin-bottom: 26px !important;
+  }
+
+  .step-badge {
+    width: 60px !important;
+    height: 60px !important;
+  }
+
+  .step-icon-3d {
+    width: 42px !important;
+    height: 42px !important;
+  }
+
+  .outcome,
+  .step .outcome {
+    display: block !important;
+    margin-top: 20px !important;
+    padding: 18px 20px !important;
+  }
+
+  .outcome b,
+  .outcome span,
+  .step .outcome b,
+  .step .outcome span {
+    font-size: 17px !important;
+  }
+
+  .styles-section .styles-intro {
+    padding-bottom: 20px !important;
+  }
+
+  .styles-section .style-list.section {
+    padding-top: 8px !important;
+  }
+
+  .autumn-edge {
+    width: 54px !important;
+    opacity: .78 !important;
+  }
+
+  .edge-step-one,
+  .edge-step-two,
+  .edge-money,
+  .edge-finale {
+    width: 58px !important;
+  }
+}

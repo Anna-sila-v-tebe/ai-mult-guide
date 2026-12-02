@@ -1,0 +1,144 @@
+:root {
+  --v26-ink: #171713;
+  --v26-pink: #ff2970;
+}
+
+/* Six small corrections only — the v25 layout stays intact. */
+.storyboard small {
+  color: #fff !important;
+}
+
+/* Reveal the top of the microphone without changing the shared icon size. */
+.step-icon-3d.icon-2 {
+  background-position: 50% 38% !important;
+}
+
+/* Keep service logos clear of long headings, including HeyGen. */
+.service-list article {
+  position: relative !important;
+}
+
+.service-list .network-logo {
+  position: absolute !important;
+  top: 24px !important;
+  right: 24px !important;
+  z-index: 2 !important;
+}
+
+.service-list article > span,
+.service-list article h3 {
+  position: relative !important;
+  z-index: 1 !important;
+  max-width: calc(100% - 72px) !important;
+}
+
+.service-list article h3 {
+  padding-right: 6px !important;
+}
+
+/* The VeoSeeBot strip is black, with no orange/yellow underlay. */
+.veoseebot-choice {
+  color: #fff !important;
+  background: var(--v26-ink) !important;
+  background-image: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+.veoseebot-choice .inline-tool,
+.veoseebot-choice .inline-tool:hover,
+.veoseebot-choice .inline-tool:focus-visible {
+  color: #fff !important;
+}
+
+/* Restore the original dimensional piggy bank in the bonus heading. */
+.money-heading {
+  position: relative !important;
+  padding-right: 116px !important;
+}
+
+.money-heading::before,
+.money-heading::after {
+  content: none !important;
+  display: none !important;
+}
+
+.money-icon {
+  display: block !important;
+  position: absolute !important;
+  top: -18px !important;
+  right: 0 !important;
+  width: 104px !important;
+  height: 104px !important;
+  object-fit: contain !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  filter: none !important;
+}
+
+/* “Клуба” stays white; only small sparks appear on hover/focus. */
+.final-copy .course-note a {
+  position: relative !important;
+  display: inline-block !important;
+  color: #fff !important;
+  isolation: isolate !important;
+}
+
+.final-copy .course-note a:hover,
+.final-copy .course-note a:focus-visible {
+  color: #fff !important;
+}
+
+.final-copy .course-note a::before,
+.final-copy .course-note a::after {
+  position: absolute !important;
+  color: #fff !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  transition: opacity .18s ease, transform .28s ease !important;
+}
+
+.final-copy .course-note a::before {
+  content: "✦" !important;
+  top: -13px !important;
+  left: -16px !important;
+  font-size: 13px !important;
+  transform: scale(.35) rotate(-25deg) !important;
+}
+
+.final-copy .course-note a::after {
+  content: "✧" !important;
+  top: -10px !important;
+  right: -17px !important;
+  font-size: 16px !important;
+  transform: scale(.35) rotate(24deg) !important;
+}
+
+.final-copy .course-note a:hover::before,
+.final-copy .course-note a:hover::after,
+.final-copy .course-note a:focus-visible::before,
+.final-copy .course-note a:focus-visible::after {
+  opacity: 1 !important;
+  transform: scale(1) rotate(0deg) !important;
+}
+
+@media (max-width: 760px) {
+  .service-list article > span,
+  .service-list article h3 {
+    max-width: calc(100% - 62px) !important;
+  }
+
+  .money-heading {
+    padding-top: 88px !important;
+    padding-right: 0 !important;
+  }
+
+  .money-icon {
+    top: -12px !important;
+    left: 0 !important;
+    right: auto !important;
+    width: 92px !important;
+    height: 92px !important;
+  }
+}

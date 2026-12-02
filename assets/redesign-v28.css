@@ -1,0 +1,24 @@
+/* Keep every editorial drawing tied to its own semantic card. */
+.benefit-grid .context-icon.context-0 {
+  background-position: 0% 0% !important;
+}
+
+.benefit-grid .context-icon.context-1 {
+  background-position: 50% 0% !important;
+}
+
+.benefit-grid .context-icon.context-2 {
+  background-position: 100% 0% !important;
+}
+
+.style-choice .context-icon.context-3 {
+  background-position: 0% 100% !important;
+}
+
+.style-choice .context-icon.context-4 {
+  background-position: 50% 100% !important;
+}
+
+.style-choice .context-icon.context-5 {
+  background-position: 100% 100% !important;
+}

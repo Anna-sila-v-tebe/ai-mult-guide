@@ -1,0 +1,646 @@
+:root {
+  --body-size: 18px;
+  --body-leading: 1.52;
+  --section-space: 68px;
+  --gold: #f7c928;
+}
+
+body { font-size: var(--body-size); }
+p { line-height: var(--body-leading); }
+.section { padding-top: var(--section-space); padding-bottom: var(--section-space); }
+.hero { min-height: auto; padding-top: 30px; padding-bottom: 22px; }
+.hero-copy { padding-block: 10px; }
+.hero + .intro.section { padding-top: 26px; }
+.intro h2 { margin-bottom: 34px; }
+.intro-main { margin: 46px auto 34px; }
+.step-head { margin-bottom: 40px; }
+.intro h2,
+.step-head h2,
+.styles-heading h2,
+.money-heading h2,
+.final-copy h2 {
+  color: #171713 !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: clamp(36px, 3vw, 46px) !important;
+  font-weight: 500 !important;
+  line-height: 1.08 !important;
+}
+
+/* Compact text frames: no decorative image sits behind readable copy. */
+.guide-badge::before,
+.guide-badge::after,
+.leaf-copy::before,
+.leaf-copy::after,
+.outcome::before,
+.outcome::after { display: none !important; }
+
+.guide-badge,
+.leaf-copy,
+.outcome {
+  overflow: visible !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  filter: none;
+  border: 1px solid currentColor !important;
+  outline: 1px solid color-mix(in srgb, currentColor 42%, transparent) !important;
+  outline-offset: 6px !important;
+}
+
+.guide-badge {
+  width: fit-content;
+  max-width: 330px;
+  height: auto;
+  margin: 30px 7px 7px;
+  padding: 15px 21px 16px;
+  color: var(--rust);
+}
+.guide-badge small {
+  max-width: none;
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.25;
+}
+.intro h2 mark { color: #171713 !important; }
+
+.intro-opening {
+  grid-template-columns: 300px minmax(0, 1fr);
+  gap: 38px;
+  max-width: 1160px;
+}
+.leaf-copy {
+  width: 100%;
+  min-height: 0;
+  align-self: center;
+  padding: 30px 34px 32px;
+  color: var(--rust);
+}
+.leaf-copy p {
+  width: 100%;
+  max-width: none;
+  color: var(--ink);
+  font-size: clamp(19px, 1.45vw, 22px);
+  font-weight: 400;
+  line-height: 1.42;
+}
+
+.tool-pills a,
+.step-tools a,
+.inline-tool {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+}
+.step-tools p {
+  margin-top: 12px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.45;
+}
+.step-tools p .inline-tool { font-weight: 700; }
+.benefit-grid p,
+.step p,
+.service-list p,
+.money-grid p,
+.final-copy p { font-size: 18px; font-weight: 400; }
+
+.scenario-grid,
+.story-grid,
+.voice-grid,
+.montage,
+.money-layout,
+.finale > .section { gap: 42px; }
+.prompt { margin-top: 36px !important; }
+.explain { margin-top: 26px !important; }
+.storyboard { margin-top: 30px !important; }
+.story-grid { margin-top: 32px; }
+.frames-row { margin-top: 34px; }
+.voice-after { margin-top: 30px; }
+
+.outcome {
+  display: flex;
+  width: calc(100% - 14px);
+  min-height: 0;
+  margin: 34px 7px 7px !important;
+  padding: 23px 28px 25px;
+  align-items: center;
+  justify-content: flex-start;
+  gap: .32em;
+  text-align: left;
+  color: var(--link-green);
+}
+.outcome b,
+.outcome span {
+  position: relative;
+  z-index: 2;
+  color: var(--ink);
+  font-family: Georgia, serif;
+  font-size: clamp(18px, 1.55vw, 21px);
+  font-weight: 400;
+  line-height: 1.34;
+  text-shadow: none;
+}
+.outcome b { flex: 0 0 auto; color: var(--link-green); font-weight: 700; }
+.rust .outcome,
+.olive .outcome { color: #fff5d6; }
+.rust .outcome b,
+.rust .outcome span,
+.olive .outcome b,
+.olive .outcome span { color: #fffdf2; }
+
+.styles-intro.section { padding-bottom: 40px; }
+.style-list.section { padding-top: 18px; padding-bottom: 52px; }
+.styles-reading { margin-top: 30px; }
+.english-tip {
+  margin-top: 22px !important;
+  padding: 30px 48px 34px !important;
+  color: var(--rust) !important;
+  font-size: 20px !important;
+  font-weight: 400 !important;
+  line-height: 1.4;
+  background-position: center top !important;
+  background-size: 100% 200% !important;
+}
+.style-list { gap: 24px; }
+.warning { padding-top: 40px; padding-bottom: 54px; }
+.warning p { font-size: 19px; }
+.warning b { margin-top: 20px; font-size: 24px; font-weight: 400; }
+.warning b span {
+  padding: .18em .55em .26em;
+  font-weight: 400;
+  background-position: center top !important;
+  background-size: 100% 200% !important;
+}
+
+.voice-conclusion {
+  padding: 28px 38px 32px !important;
+  font-size: 19px !important;
+  font-weight: 400 !important;
+  background-position: center top !important;
+  background-size: 100% 200% !important;
+}
+.service-list { margin-top: 30px; }
+.service-list article,
+.service-list article.featured { padding-top: 25px; padding-bottom: 27px; }
+.service-list article > span {
+  padding: 10px 24px 12px;
+  color: var(--ink) !important;
+  font-size: 14px;
+  font-weight: 400;
+  background-position: center bottom !important;
+  background-size: 100% 200% !important;
+}
+.veoseebot-choice { margin-top: 25px; }
+.triple-video { margin-top: 30px; }
+
+.money.section { padding-top: 58px; padding-bottom: 58px; }
+.money-heading { margin-bottom: 22px; }
+.money-grid article { padding-block: 21px; }
+.start-first {
+  margin-top: 26px;
+  max-width: 940px;
+  min-height: 0;
+  padding: 32px 66px 36px;
+  white-space: normal;
+  font-size: 23px;
+  font-weight: 400;
+  background-position: center top !important;
+  background-size: 100% 200% !important;
+}
+
+.finale > .section { gap: 50px; }
+.final-copy h2 { font-size: clamp(36px, 3vw, 46px) !important; }
+.finale .kicker {
+  padding: 10px 26px 12px;
+  font-size: 16px;
+  font-weight: 400;
+  background-position: center top !important;
+  background-size: 100% 200% !important;
+}
+.subscribe-line { margin-top: 22px; }
+
+.topbar a:hover,
+.step:not(.rust):not(.olive) a:hover,
+.money a:hover,
+.finale a:hover,
+footer a:hover { color: #171713 !important; }
+.rust a:hover,
+.olive a:hover,
+.styles-section a:hover { color: #fff !important; }
+
+@media (max-width: 760px) {
+  :root { --section-space: 52px; }
+  body { font-size: 17px; }
+  .topbar {
+    height: auto;
+    min-height: 108px;
+    padding: 12px 16px;
+    flex-wrap: wrap;
+    row-gap: 10px;
+  }
+  .logo span { display: inline; font-size: 13px; }
+  .mini-cta { font-size: 13px; }
+  .topbar nav {
+    order: 3;
+    width: 100%;
+    display: flex !important;
+    justify-content: space-between;
+    gap: 12px;
+    padding-top: 10px;
+    border-top: 1px solid var(--line);
+  }
+  .topbar nav a {
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+  }
+  .hero { padding: 24px 18px 18px; gap: 26px; }
+  .hero + .intro.section { padding-top: 22px; }
+  .intro-main { margin: 38px auto 28px; }
+
+  .guide-badge {
+    width: fit-content;
+    max-width: calc(100vw - 52px);
+    height: auto;
+    margin-left: 7px;
+  }
+  .guide-badge small { font-size: 15px; }
+  .intro-opening { grid-template-columns: 1fr; gap: 26px; }
+  .leaf-copy {
+    min-height: 0;
+    padding: 25px 24px 27px;
+  }
+  .leaf-copy p { max-width: none; font-size: 18px; line-height: 1.44; }
+  .leaf-copy p br { display: none; }
+
+  .step-head { margin-bottom: 32px; }
+  .intro h2,
+  .step-head h2,
+  .styles-heading h2,
+  .money-heading h2,
+  .final-copy h2 { font-size: clamp(30px, 8vw, 36px) !important; }
+  .tool-pills a,
+  .step-tools a,
+  .inline-tool { font-size: 17px; font-weight: 700; }
+  .step-tools p { font-size: 17px; font-weight: 400; }
+  .benefit-grid p,
+  .step p,
+  .service-list p,
+  .money-grid p,
+  .final-copy p { font-size: 17px; }
+  .scenario-grid,
+  .story-grid,
+  .voice-grid,
+  .montage,
+  .money-layout,
+  .finale > .section { gap: 27px; }
+
+  .outcome {
+    min-height: 0;
+    padding: 22px 20px 24px;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+    gap: .25em;
+    text-align: center;
+  }
+  .outcome b,
+  .outcome span { font-size: 18px; }
+
+  .english-tip { padding: 30px 28px 34px !important; font-size: 19px !important; }
+  .voice-conclusion { padding: 28px 28px 32px !important; font-size: 18px !important; }
+  .warning b { font-size: 21px; }
+  .start-first { margin-top: 22px; padding: 32px 30px 36px; font-size: 20px; }
+  .money.section { padding-top: 48px; padding-bottom: 48px; }
+  .final-copy h2 { font-size: clamp(30px, 8vw, 36px) !important; }
+}
+
+@media (max-width: 420px) {
+  .topbar nav a { font-size: 13px; }
+  .leaf-copy { min-height: 0; padding: 23px 20px 25px; }
+  .outcome { min-height: 0; padding: 21px 18px 23px; }
+  .outcome b,
+  .outcome span { font-size: 18px; }
+  .english-tip,
+  .voice-conclusion { padding-inline: 24px !important; }
+}
+
+/* Final consistency pass. */
+.styles-section .styles-heading h2,
+.step.rust .step-title h2,
+.step.olive .step-title h2 {
+  color: #fffdf2 !important;
+}
+
+.outcome {
+  justify-content: flex-start !important;
+  align-items: center !important;
+  gap: .32em !important;
+  padding: 24px 44px 26px !important;
+  text-align: left !important;
+}
+.outcome b,
+.outcome span {
+  color: var(--ink) !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: 20px !important;
+  line-height: 1.42 !important;
+}
+.outcome b { font-weight: 700 !important; }
+.outcome span { font-weight: 400 !important; }
+.rust .outcome b,
+.rust .outcome span,
+.olive .outcome b,
+.olive .outcome span {
+  color: #fffdf2 !important;
+}
+
+.english-tip,
+.voice-conclusion,
+.start-first,
+.finale .kicker,
+.warning b span {
+  position: relative;
+  isolation: isolate;
+  overflow: visible;
+  background: none !important;
+}
+.english-tip::before,
+.voice-conclusion::before,
+.finale .kicker::before,
+.warning b span::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -18% -2% -14%;
+  background-image: url(../images/autumn-paint-stroke-sprite.png);
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: 100% 200%;
+  pointer-events: none;
+}
+.start-first::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -16% -2%;
+  background-image: url(../images/autumn-paint-stroke-sprite.png);
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  background-size: 100% 200%;
+  pointer-events: none;
+}
+
+.timeline li {
+  grid-template-columns: 50px minmax(0, 1fr) !important;
+  align-items: center !important;
+}
+.timeline span {
+  display: grid !important;
+  place-items: center !important;
+  width: 46px !important;
+  height: 46px !important;
+  padding: 0 !important;
+  color: #ffd84a !important;
+  background: transparent !important;
+  border: 2px solid #ffd84a !important;
+  border-radius: 50% !important;
+  font-family: "Segoe Script", "Brush Script MT", cursive !important;
+  font-size: 23px !important;
+  font-style: italic;
+  font-weight: 600 !important;
+  line-height: 1 !important;
+}
+
+.money-heading h2 { max-width: 760px; }
+.acorn-money {
+  right: 44px !important;
+  bottom: 96px !important;
+}
+.finale .kicker {
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+}
+
+@media (min-width: 761px) {
+  .step-head { align-items: start !important; }
+  .step-title,
+  .step-tools {
+    align-self: start !important;
+    padding-top: 0 !important;
+  }
+  .step-title .kicker,
+  .step-tools .tool-pills { margin-top: 0 !important; }
+}
+
+@media (max-width: 760px) {
+  .outcome {
+    justify-content: flex-start !important;
+    padding: 22px 26px 24px !important;
+    text-align: left !important;
+  }
+  .outcome b,
+  .outcome span { font-size: 18px !important; }
+  .acorn-money {
+    right: 12px !important;
+    bottom: 72px !important;
+  }
+}
+
+/* Match the intro framed copy exactly to the final "Ты прошёл весь путь" kicker. */
+.leaf-copy p {
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  line-height: 1.55 !important;
+  letter-spacing: .12em !important;
+  text-transform: uppercase !important;
+}
+
+/* v18: cache-safe final positioning fixes from the supplied screenshots. */
+.outcome {
+  width: calc(100% - 56px) !important;
+  max-width: 1124px !important;
+  margin: 34px auto 7px !important;
+}
+
+.english-tip {
+  grid-column: 1 / -1 !important;
+  width: 100% !important;
+  max-width: none !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding: 34px 70px 38px !important;
+}
+.english-tip::before {
+  inset: -14% -1.5% -12% !important;
+}
+
+.warning b {
+  display: flex !important;
+  align-items: center !important;
+  gap: 14px !important;
+  font-size: 22px !important;
+  font-weight: 400 !important;
+  line-height: 1.45 !important;
+}
+.warning b span {
+  flex: 0 0 auto !important;
+  padding: .16em .42em .22em !important;
+  font-size: 22px !important;
+  font-weight: 400 !important;
+  white-space: nowrap !important;
+}
+.warning b span::before {
+  inset: -22% -5% -17% !important;
+}
+
+.step.rust .tool-pills a[href*="capcut.com"],
+.step.rust .tool-pills a[href*="capcut.com"]:hover {
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+@media (max-width: 760px) {
+  .outcome {
+    width: calc(100% - 32px) !important;
+    margin: 28px auto 7px !important;
+  }
+  .english-tip {
+    padding: 32px 26px 36px !important;
+  }
+  .warning b {
+    display: block !important;
+    font-size: 20px !important;
+  }
+  .warning b span {
+    display: inline-block !important;
+    margin-right: 8px !important;
+    font-size: 20px !important;
+  }
+}
+
+/* v16: typography, alignment and interaction consistency. */
+.leaf-copy p {
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: 26px !important;
+  font-weight: 500 !important;
+  line-height: 1.42 !important;
+  letter-spacing: .01em !important;
+}
+
+.outcome {
+  display: grid !important;
+  width: 100% !important;
+  max-width: 1124px !important;
+  margin: 34px auto 7px !important;
+  grid-template-columns: max-content minmax(0, 1fr) !important;
+  align-items: start !important;
+  justify-content: stretch !important;
+  column-gap: 8px !important;
+  row-gap: 0 !important;
+  padding: 24px 44px 26px !important;
+  text-align: left !important;
+}
+.outcome b,
+.outcome span {
+  align-self: start !important;
+  margin: 0 !important;
+  text-align: left !important;
+}
+
+.timeline li {
+  grid-template-columns: 46px minmax(0, 1fr) !important;
+  column-gap: 18px !important;
+}
+.timeline li p { margin: 0 !important; }
+
+.step-title,
+.styles-heading > div,
+.money-heading,
+.final-copy {
+  text-align: left !important;
+}
+.step-title .kicker,
+.styles-heading .kicker,
+.money-heading .kicker,
+.final-copy .kicker {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  text-align: left !important;
+  transform: none !important;
+}
+.step-title h2,
+.styles-heading h2,
+.money-heading h2,
+.final-copy h2 {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  text-align: left !important;
+}
+.step-title .kicker,
+.styles-heading .kicker { margin-bottom: 8px !important; }
+.money-heading .kicker,
+.final-copy .kicker { margin-bottom: 12px !important; }
+
+a { transition: color .18s ease !important; }
+.topbar a:hover,
+.hero a:hover,
+.intro a:hover,
+.step:not(.rust):not(.olive) a:hover,
+.money a:hover,
+.finale a:hover,
+footer a:hover {
+  color: #3f7147 !important;
+}
+.rust a:hover,
+.olive a:hover,
+.styles-section a:hover,
+footer a:hover {
+  color: #ffffff !important;
+}
+
+@media (max-width: 760px) {
+  .leaf-copy p { font-size: 21px !important; }
+  .outcome {
+    width: 100% !important;
+    margin: 28px auto 7px !important;
+    grid-template-columns: 1fr !important;
+    row-gap: 4px !important;
+    padding: 22px 26px 24px !important;
+  }
+  .timeline li {
+    grid-template-columns: 42px minmax(0, 1fr) !important;
+    column-gap: 14px !important;
+  }
+  .timeline span {
+    width: 42px !important;
+    height: 42px !important;
+  }
+}
+
+/* v18.1: the intro copy repeats the final kicker typography exactly. */
+.leaf-copy p,
+.finale .kicker {
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  line-height: 1.5 !important;
+  letter-spacing: .12em !important;
+  text-transform: uppercase !important;
+}
+
+/* CapCut changes visibly on hover, like the other tool links. */
+.step.rust .tool-pills a[href*="capcut.com"]:hover {
+  color: #1f1e19 !important;
+  border-color: #1f1e19 !important;
+}
+
+@media (max-width: 760px) {
+  .leaf-copy p,
+  .finale .kicker {
+    font-size: 13px !important;
+  }
+}

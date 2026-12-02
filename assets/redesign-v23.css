@@ -1,0 +1,300 @@
+:root {
+  --v23-pink: #ff2970;
+  --v23-orange: #ff905a;
+  --v23-green: #2f704a;
+  --v23-ink: #171713;
+  --v20-yellow: #ff2970;
+}
+
+/* Buttons: the surface becomes black, the label always stays white. */
+.mini-cta:hover,
+.mini-cta:focus-visible,
+.button.telegram:hover,
+.button.telegram:focus-visible,
+.tool-pills a:hover,
+.tool-pills a:focus-visible,
+.step:not(.olive) .tool-pills a:hover,
+.step:not(.olive) .tool-pills a:focus-visible,
+.step.olive .tool-pills a:hover,
+.step.olive .tool-pills a:focus-visible,
+.step.rust .tool-pills a[href*="capcut"]:hover,
+.step.rust .tool-pills a[href*="capcut"]:focus-visible {
+  color: #fff !important;
+  background: var(--v23-ink) !important;
+  border-color: var(--v23-ink) !important;
+}
+
+.mini-cta:hover svg,
+.mini-cta:focus-visible svg,
+.button.telegram:hover svg,
+.button.telegram:focus-visible svg {
+  fill: #fff !important;
+}
+
+/* A single aligned header system for all five steps. */
+.step-head {
+  display: grid !important;
+  grid-template-columns: 68px minmax(240px, 1fr) minmax(300px, .82fr) 48px !important;
+  grid-template-areas: "badge title tools icon" !important;
+  align-items: center !important;
+  gap: 18px !important;
+  margin-bottom: 32px !important;
+}
+
+.step-badge {
+  grid-area: badge !important;
+  align-self: center !important;
+}
+
+.step-title {
+  grid-area: title !important;
+  align-self: center !important;
+  min-width: 0 !important;
+}
+
+.step-tools {
+  grid-area: tools !important;
+  align-self: center !important;
+  width: 100% !important;
+  max-width: 430px !important;
+}
+
+.step-icon-3d {
+  grid-area: icon !important;
+  justify-self: end !important;
+  align-self: center !important;
+  width: 46px !important;
+  height: 46px !important;
+  background: rgba(255,255,255,.94) !important;
+  border: 1.5px solid var(--v23-pink) !important;
+  border-radius: 12px !important;
+  box-shadow: none !important;
+}
+
+.step-icon-3d::before {
+  width: 24px !important;
+  height: 24px !important;
+  background: var(--v23-pink) !important;
+}
+
+/* Hand-drawn functional pictograms for each step. */
+.icon-0::before {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 19.5h8M6 15l9.8-9.8 3 3L9 18H6v-3Zm8-8 3 3M4 4h7M4 8h5' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") !important;
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 19.5h8M6 15l9.8-9.8 3 3L9 18H6v-3Zm8-8 3 3M4 4h7M4 8h5' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") !important;
+}
+
+.icon-1::before {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='3' y='5' width='13' height='11' rx='1.5' fill='none' stroke='black' stroke-width='2'/%3E%3Cpath d='m4 14 4-4 3 3 2-2 3 3M8 19h13V9' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") !important;
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='3' y='5' width='13' height='11' rx='1.5' fill='none' stroke='black' stroke-width='2'/%3E%3Cpath d='m4 14 4-4 3 3 2-2 3 3M8 19h13V9' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") !important;
+}
+
+.icon-2::before {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 5a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0V5Zm-3 6a6 6 0 0 0 12 0M12 18v3M8 21h8' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") !important;
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 5a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0V5Zm-3 6a6 6 0 0 0 12 0M12 18v3M8 21h8' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") !important;
+}
+
+.icon-3::before {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m9 7 8 5-8 5V7ZM4 4v3M2.5 5.5h3M19 3v4M17 5h4M19 17v4M17 19h4' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") !important;
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m9 7 8 5-8 5V7ZM4 4v3M2.5 5.5h3M19 3v4M17 5h4M19 17v4M17 19h4' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") !important;
+}
+
+.icon-4::before {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 8h18v12H3V8Zm0 4h18M5 8l2-4h4L9 8m5 0 2-4h4l-2 4' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") !important;
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 8h18v12H3V8Zm0 4h18M5 8l2-4h4L9 8m5 0 2-4h4l-2 4' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") !important;
+}
+
+/* Remove visual trays behind images and video. */
+.video-shell,
+.final-video,
+.style-video,
+.montage-video,
+.story-visual,
+.frames-row,
+.money-art {
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+.video-shell,
+.video-shell iframe,
+.story-visual,
+.money-art,
+.montage-poster,
+.frames-row img {
+  border-radius: 0 !important;
+}
+
+.story-visual.story-left {
+  background-image: url("../images/grandma-baking-disney-v23.png") !important;
+  background-position: center 42% !important;
+  background-size: cover !important;
+}
+
+/* Show three styles first; reveal the rest on demand. */
+.style-list.is-collapsed > .style-card:nth-of-type(n + 4) {
+  display: none !important;
+}
+
+.styles-toggle {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: min(360px, calc(100% - 44px)) !important;
+  margin: 18px auto 30px !important;
+  padding: 15px 24px !important;
+  color: #fff !important;
+  background: var(--v23-pink) !important;
+  border: 2px solid var(--v23-pink) !important;
+  border-radius: 999px !important;
+  font-size: 17px !important;
+  font-weight: 750 !important;
+  line-height: 1.2 !important;
+  cursor: pointer !important;
+  transition: background-color .2s ease, border-color .2s ease, transform .2s ease !important;
+}
+
+.styles-toggle:hover,
+.styles-toggle:focus-visible {
+  color: #fff !important;
+  background: var(--v23-ink) !important;
+  border-color: #fff !important;
+  transform: translateY(-2px) !important;
+}
+
+.styles-section .styles-intro {
+  padding-bottom: 18px !important;
+}
+
+.styles-section .style-list.section {
+  padding-top: 0 !important;
+  padding-bottom: 10px !important;
+}
+
+/* Quiet handwritten label: white text and a white outline only. */
+.final-copy .kicker {
+  color: #fff !important;
+  background: transparent !important;
+  border: 1.5px solid #fff !important;
+  border-radius: 999px !important;
+  font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive !important;
+  font-size: 16px !important;
+  font-style: italic !important;
+  font-weight: 500 !important;
+  letter-spacing: .02em !important;
+  text-transform: none !important;
+}
+
+/* The pink course copy is softer and slightly smaller. */
+.final-copy > p.course-note:not(.kicker):not(.subscribe-line) {
+  color: var(--v23-pink) !important;
+  font-size: 16px !important;
+  font-weight: 650 !important;
+  line-height: 1.5 !important;
+}
+
+.final-copy .course-note a {
+  color: #fff !important;
+  font-weight: 750 !important;
+}
+
+/* Editorial autumn sprite: different crops are used around the page. */
+.autumn-edge,
+.final-maple {
+  object-fit: cover !important;
+  object-position: center !important;
+  filter: none !important;
+}
+
+.autumn-edge {
+  width: 122px !important;
+  height: 84px !important;
+  opacity: .96 !important;
+}
+
+.autumn-leaf { object-position: 8% center !important; }
+.autumn-rowan { object-position: 51% center !important; }
+.autumn-acorns { object-position: 92% center !important; }
+
+.edge-intro { right: 12px !important; top: 28px !important; }
+.edge-step-one { left: 8px !important; bottom: 20px !important; }
+.edge-step-two { right: 10px !important; top: 44% !important; }
+.edge-styles { right: 8px !important; top: 14px !important; }
+.edge-money { right: 10px !important; bottom: 20px !important; }
+.edge-finale { left: 8px !important; bottom: 14px !important; }
+
+.final-copy {
+  position: relative !important;
+}
+
+.final-maple {
+  position: absolute !important;
+  top: -18px !important;
+  right: -12px !important;
+  width: 96px !important;
+  height: 72px !important;
+  object-position: 8% center !important;
+  pointer-events: none !important;
+  z-index: 0 !important;
+}
+
+.final-copy > :not(.final-maple) {
+  position: relative !important;
+  z-index: 1 !important;
+}
+
+@media (max-width: 900px) {
+  .step-head {
+    grid-template-columns: 64px minmax(0, 1fr) 46px !important;
+    grid-template-areas:
+      "badge title icon"
+      "tools tools tools" !important;
+    gap: 12px !important;
+  }
+
+  .step-tools {
+    max-width: none !important;
+    margin-top: 6px !important;
+  }
+}
+
+@media (max-width: 760px) {
+  .step-head {
+    grid-template-columns: 58px minmax(0, 1fr) 42px !important;
+    gap: 10px !important;
+    margin-bottom: 26px !important;
+  }
+
+  .step-badge {
+    width: 58px !important;
+    height: 58px !important;
+  }
+
+  .step-icon-3d {
+    width: 42px !important;
+    height: 42px !important;
+  }
+
+  .styles-section .styles-intro {
+    padding-bottom: 12px !important;
+  }
+
+  .styles-toggle {
+    margin-top: 12px !important;
+    margin-bottom: 22px !important;
+    font-size: 16px !important;
+  }
+
+  .autumn-edge {
+    width: 82px !important;
+    height: 58px !important;
+  }
+
+  .final-maple {
+    top: -8px !important;
+    right: -6px !important;
+    width: 68px !important;
+    height: 52px !important;
+  }
+}

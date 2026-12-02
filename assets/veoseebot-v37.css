@@ -1,0 +1,46 @@
+/* v37: two convenient VeoSeeBot entry points. Existing layout is unchanged. */
+.veoseebot-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .35em .55em;
+  vertical-align: middle;
+  max-width: 100%;
+}
+.veoseebot-link,
+.veoseebot-link:link,
+.veoseebot-link:visited {
+  display: inline-block;
+  font: inherit;
+  font-weight: 700 !important;
+  color: #22618c !important;
+  text-decoration: underline !important;
+  text-decoration-thickness: 1px !important;
+  text-underline-offset: 3px !important;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.veoseebot-link:hover,
+.veoseebot-link:focus-visible {
+  color: #124165 !important;
+  text-decoration-thickness: 2px !important;
+}
+.veoseebot-separator { color: inherit; opacity: .8; white-space: nowrap; }
+.step-tools .veoseebot-access { line-height: 1.55; }
+.veoseebot-choice {
+  margin-top: 24px !important;
+  padding: 20px 24px !important;
+  background: #dceffb !important;
+  color: #193f5d !important;
+  border: 1px solid #c3e1f1 !important;
+  border-radius: 20px !important;
+  box-shadow: none !important;
+  line-height: 1.55 !important;
+  font-weight: 500 !important;
+}
+.veoseebot-choice .veoseebot-links { display: inline-flex; }
+.veoseebot-choice .veoseebot-link { color: #174e79 !important; }
+@media (max-width: 640px) {
+  .veoseebot-links { display: flex; margin-top: 7px; gap: 5px 8px; }
+  .veoseebot-choice { padding: 18px 17px !important; }
+}

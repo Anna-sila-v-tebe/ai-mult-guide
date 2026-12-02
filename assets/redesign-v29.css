@@ -1,0 +1,14 @@
+/* Let the native Kinescope player remain visible while the clip is playing. */
+.montage-poster,
+.montage-video::after {
+  content: none !important;
+  display: none !important;
+}
+
+.montage-video .video-shell,
+.montage-video iframe {
+  position: relative !important;
+  z-index: 1 !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}

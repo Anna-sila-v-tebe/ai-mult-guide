@@ -1,0 +1,266 @@
+/* v34 fixes: top line removal, montage pill readability, new winter image, lightbox, animated snowfall */
+html, body {
+  margin: 0 !important;
+  padding: 0 !important;
+  background: #14395c !important;
+  overflow-x: hidden !important;
+}
+body {
+  position: relative;
+}
+.top-edge-fix {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 12px;
+  background: #14395c;
+  z-index: 0;
+  pointer-events: none;
+}
+main, header, section, footer { position: relative; z-index: 1; }
+.topbar {
+  margin-top: 0 !important;
+  border-top: none !important;
+  box-shadow: none !important;
+}
+.hero,
+.hero::before,
+.hero::after {
+  border-top: none !important;
+}
+
+/* snowfall */
+.snowfall {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+.snowfall-layer {
+  position: absolute;
+  inset: -100% 0 0 0;
+  background-repeat: repeat;
+  will-change: transform;
+  opacity: .55;
+}
+.snowfall-layer.layer-1 {
+  background-image:
+    radial-gradient(circle, rgba(255,255,255,.92) 0 1px, transparent 1.6px),
+    radial-gradient(circle, rgba(255,255,255,.7) 0 2px, transparent 2.7px);
+  background-size: 120px 120px, 220px 220px;
+  background-position: 10px 10px, 90px 30px;
+  animation: snowfallMove1 22s linear infinite;
+}
+.snowfall-layer.layer-2 {
+  background-image:
+    radial-gradient(circle, rgba(235,245,255,.85) 0 1.6px, transparent 2px),
+    radial-gradient(circle, rgba(255,255,255,.55) 0 2.8px, transparent 3.2px);
+  background-size: 160px 160px, 260px 260px;
+  background-position: 40px 0, 10px 70px;
+  animation: snowfallMove2 30s linear infinite;
+  opacity: .4;
+}
+.snowfall-layer.layer-3 {
+  background-image: url('winter-flakes-light.svg');
+  background-size: 420px auto;
+  background-position: center top;
+  animation: snowfallMove3 40s linear infinite;
+  opacity: .2;
+}
+@keyframes snowfallMove1 {
+  from { transform: translateY(-10%) translateX(0); }
+  to { transform: translateY(100%) translateX(-18px); }
+}
+@keyframes snowfallMove2 {
+  from { transform: translateY(-12%) translateX(-20px); }
+  to { transform: translateY(100%) translateX(24px); }
+}
+@keyframes snowfallMove3 {
+  from { transform: translateY(-6%); }
+  to { transform: translateY(100%); }
+}
+
+/* montage step fixes */
+.step-five .step-head,
+.step-five .step-title,
+.step-five .step-tools,
+.step-five .tool-pills,
+.step-five .tool-pills a {
+  position: relative;
+  z-index: 4;
+}
+.step-five .step-head::before,
+.step-five .step-head::after,
+.step-five .step-tools::before,
+.step-five .step-tools::after,
+.step-five .step-title::before,
+.step-five .step-title::after,
+.step-five .tool-pills::before,
+.step-five .tool-pills::after,
+.step-five .step-icon-3d::after,
+.step-five .montage-video::after,
+.step-five .montage-poster {
+  display: none !important;
+  content: none !important;
+}
+.step-five .step-icon-3d {
+  display: grid !important;
+  place-items: center !important;
+  background: rgba(255,255,255,.35) !important;
+  border: 1px solid rgba(80,130,170,.25) !important;
+}
+.step-five .step-icon-3d::before {
+  content: '✂';
+  font-size: 34px;
+  line-height: 1;
+  color: #3a607f;
+}
+.step-five .tool-pills a,
+.step-five .tool-pills a:hover,
+.step-five .tool-pills a:focus-visible {
+  color: #244869 !important;
+  background: #ffffff !important;
+  border: 1px solid rgba(64,104,135,.16) !important;
+  box-shadow: 0 8px 20px rgba(23, 53, 82, .12) !important;
+  font-weight: 700 !important;
+}
+.step-five .tool-pills a::before {
+  content: 'CapCut';
+  margin-right: .25em;
+}
+.step-five .tool-pills a {
+  font-size: 0 !important;
+}
+.step-five .tool-pills a::before,
+.step-five .tool-pills a::after {
+  font-size: 20px !important;
+}
+.step-five .tool-pills a::after {
+  content: ' ↗';
+}
+
+/* final section */
+.finale > .section {
+  display: grid !important;
+  grid-template-columns: minmax(320px, 540px) minmax(320px, 1fr);
+  gap: 34px !important;
+  align-items: start !important;
+}
+.final-media {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+.final-hero-art,
+.course-shot {
+  margin: 0;
+}
+.final-hero-art {
+  padding: 10px;
+  border-radius: 28px;
+  background: rgba(240, 248, 255, .12);
+  border: 1px solid rgba(220, 236, 249, .26);
+  box-shadow: 0 24px 50px rgba(8, 20, 36, .26);
+}
+.final-hero-art img {
+  display: block;
+  width: 100%;
+  border-radius: 20px;
+}
+.final-gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+.course-shot {
+  padding: 10px;
+  border-radius: 24px;
+  background: rgba(239,247,255,.12);
+  border: 1px solid rgba(220,236,249,.2);
+}
+.shot-button {
+  width: 100%;
+  display: block;
+  border: 0;
+  padding: 0;
+  cursor: zoom-in;
+  background: transparent;
+}
+.shot-button img {
+  display: block;
+  width: 100%;
+  border-radius: 16px;
+}
+.course-shot figcaption {
+  margin-top: 8px;
+  text-align: center;
+  font-size: 14px;
+  color: #dfeefd;
+}
+.shot-lightbox[hidden] { display: none !important; }
+.shot-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 99;
+  background: rgba(7, 17, 29, .84);
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+.shot-lightbox-inner {
+  position: relative;
+  max-width: min(1100px, 92vw);
+  max-height: 88vh;
+}
+.shot-lightbox-image {
+  display: block;
+  max-width: 100%;
+  max-height: 88vh;
+  border-radius: 18px;
+  box-shadow: 0 25px 60px rgba(0,0,0,.45);
+}
+.shot-lightbox-close {
+  position: absolute;
+  top: -12px;
+  right: -12px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 0;
+  background: #fff;
+  color: #173654;
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(0,0,0,.25);
+}
+
+/* make nav line cleaner */
+.topbar::before,
+.topbar::after { border: none !important; }
+
+@media (max-width: 960px) {
+  .finale > .section {
+    grid-template-columns: 1fr !important;
+  }
+}
+@media (max-width: 640px) {
+  .shot-lightbox {
+    padding: 12px;
+  }
+  .shot-lightbox-close {
+    top: 8px;
+    right: 8px;
+  }
+  .final-hero-art,
+  .course-shot {
+    border-radius: 20px;
+    padding: 8px;
+  }
+  .final-hero-art img,
+  .shot-button img {
+    border-radius: 14px;
+  }
+}

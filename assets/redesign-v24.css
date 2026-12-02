@@ -1,0 +1,276 @@
+:root {
+  --v24-pink: #ff2970;
+  --v24-orange: #ff905a;
+  --v24-green: #2f704a;
+  --v24-ink: #171713;
+}
+
+/* The opening Kinescope clip is vertical, without a horizontal card. */
+.hero {
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 390px) !important;
+  align-items: center !important;
+}
+
+.hero-video,
+.hero-video-vertical,
+.vertical-example,
+.final-video,
+.montage-video,
+.style-video,
+.triple-video,
+.voice-grid > .video-shell {
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  filter: none !important;
+}
+
+.hero-video,
+.hero-video-vertical {
+  width: min(100%, 390px) !important;
+  max-width: 390px !important;
+  justify-self: center !important;
+  overflow: visible !important;
+}
+
+.hero-video .video-shell,
+.hero-video-vertical .video-shell {
+  width: 100% !important;
+  max-width: 390px !important;
+  aspect-ratio: 9 / 16 !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.hero-video iframe,
+.hero-video .video-shell iframe,
+.vertical-example iframe,
+.final-video iframe,
+.montage-video iframe,
+.style-video iframe,
+.triple-video iframe,
+.voice-grid > .video-shell iframe {
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+/* The small guide label is only a fine white outline. */
+.guide-badge {
+  width: auto !important;
+  height: auto !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  margin: 26px 0 0 !important;
+  padding: 9px 17px !important;
+  color: var(--v24-ink) !important;
+  background: transparent !important;
+  background-image: none !important;
+  border: 1.5px solid #fff !important;
+  border-radius: 999px !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+.guide-badge::before,
+.guide-badge::after {
+  content: none !important;
+  display: none !important;
+}
+
+.guide-badge small {
+  color: var(--v24-ink) !important;
+  font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive !important;
+  font-size: 15px !important;
+  font-style: normal !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+  line-height: 1.35 !important;
+  text-transform: none !important;
+}
+
+/* Every button becomes black on hover; its label and icon stay white. */
+.mini-cta:hover,
+.mini-cta:focus-visible,
+.button.telegram:hover,
+.button.telegram:focus-visible,
+.styles-toggle:hover,
+.styles-toggle:focus-visible,
+.tool-pills a:hover,
+.tool-pills a:focus-visible,
+.step .tool-pills a:hover,
+.step .tool-pills a:focus-visible,
+.step.rust .tool-pills a:hover,
+.step.rust .tool-pills a:focus-visible,
+.step.olive .tool-pills a:hover,
+.step.olive .tool-pills a:focus-visible {
+  color: #fff !important;
+  background: var(--v24-ink) !important;
+  border-color: var(--v24-ink) !important;
+}
+
+.mini-cta:hover svg,
+.mini-cta:focus-visible svg,
+.button.telegram:hover svg,
+.button.telegram:focus-visible svg {
+  fill: #fff !important;
+}
+
+/* Keep the illustrations, remove only their substrates. */
+.story-visual {
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.story-visual.story-right {
+  background-color: transparent !important;
+  background-image: url("../images/story-pencil-panels.png") !important;
+  background-position: 100% 50% !important;
+  background-repeat: no-repeat !important;
+  background-size: 200% 100% !important;
+}
+
+.story-visual.story-left {
+  background-color: transparent !important;
+  background-image: url("../images/grandma-baking-disney-v23.png") !important;
+  background-position: center 42% !important;
+  background-repeat: no-repeat !important;
+  background-size: cover !important;
+}
+
+.frames-row,
+.money-art,
+.story-image,
+.montage-poster {
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+/* One alignment system for all five step headers. */
+.step-head {
+  grid-template-columns: 68px minmax(220px, 1fr) minmax(280px, .82fr) 46px !important;
+  grid-template-areas: "badge title tools icon" !important;
+  align-items: center !important;
+  column-gap: 18px !important;
+  row-gap: 12px !important;
+}
+
+.step-badge { grid-area: badge !important; }
+.step-title { grid-area: title !important; }
+.step-tools { grid-area: tools !important; }
+.step-icon-3d { grid-area: icon !important; }
+
+.step-title,
+.step-tools,
+.step-badge,
+.step-icon-3d {
+  align-self: center !important;
+}
+
+.step-title .kicker,
+.step-title h2,
+.step-tools p {
+  text-align: left !important;
+}
+
+.step-icon-3d {
+  justify-self: end !important;
+  width: 44px !important;
+  height: 44px !important;
+  background: rgba(255,255,255,.94) !important;
+  border: 1.5px solid var(--v24-pink) !important;
+  border-radius: 12px !important;
+  box-shadow: none !important;
+  filter: none !important;
+}
+
+.step-icon-3d::before {
+  width: 23px !important;
+  height: 23px !important;
+  background: var(--v24-pink) !important;
+}
+
+/* The finale label stays white, handwritten and outlined. */
+.final-copy .kicker {
+  color: #fff !important;
+  background: transparent !important;
+  background-image: none !important;
+  border: 1.5px solid #fff !important;
+  box-shadow: none !important;
+  font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+.final-copy .kicker::before,
+.final-copy .kicker::after {
+  content: none !important;
+  display: none !important;
+}
+
+@media (max-width: 980px) {
+  .hero {
+    grid-template-columns: 1fr !important;
+  }
+
+  .hero-video,
+  .hero-video-vertical {
+    width: min(100%, 360px) !important;
+    max-width: 360px !important;
+  }
+
+  .step-head {
+    grid-template-columns: 64px minmax(0, 1fr) 44px !important;
+    grid-template-areas:
+      "badge title icon"
+      "tools tools tools" !important;
+  }
+
+  .step-tools {
+    max-width: none !important;
+  }
+}
+
+@media (max-width: 760px) {
+  .hero-video,
+  .hero-video-vertical,
+  .hero-video .video-shell,
+  .hero-video-vertical .video-shell {
+    width: min(100%, 320px) !important;
+    max-width: 320px !important;
+    padding: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+  }
+
+  .guide-badge {
+    padding: 8px 14px !important;
+  }
+
+  .guide-badge small {
+    font-size: 13px !important;
+  }
+
+  .step-head {
+    grid-template-columns: 58px minmax(0, 1fr) 40px !important;
+    column-gap: 10px !important;
+  }
+
+  .step-icon-3d {
+    width: 40px !important;
+    height: 40px !important;
+  }
+}

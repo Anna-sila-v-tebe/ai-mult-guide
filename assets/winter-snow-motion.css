@@ -1,0 +1,50 @@
+/* Fine animated winter crystals and layered snowfall */
+.snowfall {
+  z-index: 0 !important;
+  contain: paint;
+}
+.snowfall-layer.layer-1 {
+  opacity: .46 !important;
+  animation: snowfallFine 19s linear infinite !important;
+}
+.snowfall-layer.layer-2 {
+  opacity: .32 !important;
+  animation: snowfallFloat 27s linear infinite !important;
+}
+.snowfall-layer.layer-3 {
+  background-image: url('winter-flakes-light.svg') !important;
+  background-size: 440px 440px !important;
+  opacity: .32 !important;
+  animation: snowfallCrystal 34s linear infinite !important;
+}
+.hero::before,.finale::before,.styles-section::before {
+  background-image: url('winter-flakes-dark.svg') !important;
+  background-size: 440px 440px !important;
+  opacity: .48 !important;
+}
+.hero::after {
+  background-image: url('winter-crystal.svg') !important;
+  opacity: .28 !important;
+  animation: crystalTurn 42s linear infinite;
+  transform-origin: center;
+}
+@keyframes snowfallFine {
+  from { transform: translate3d(0,-12%,0); }
+  to { transform: translate3d(-28px,100%,0); }
+}
+@keyframes snowfallFloat {
+  from { transform: translate3d(-18px,-14%,0); }
+  50% { transform: translate3d(16px,42%,0); }
+  to { transform: translate3d(-10px,100%,0); }
+}
+@keyframes snowfallCrystal {
+  from { transform: translate3d(0,-8%,0) rotate(0deg); }
+  to { transform: translate3d(30px,100%,0) rotate(18deg); }
+}
+@keyframes crystalTurn {
+  from { rotate: 0deg; }
+  to { rotate: 360deg; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .snowfall-layer,.hero::after { animation: none !important; }
+}

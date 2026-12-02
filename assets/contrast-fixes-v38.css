@@ -1,0 +1,111 @@
+/* v38 visual bug fixes: restore visible CapCut label & montage icon, ensure readable hover states.
+   Keep the rest of Winter v37 unchanged. */
+
+/* Montage: a prior override set font-size:0 on the real link and hid its synthetic label. */
+html body main .step.step-five.rust .step-head .step-tools .tool-pills a[href*="capcut.com"],
+html body main .step.step-five.rust .step-head .step-tools .tool-pills a[href*="capcut.com"]:link,
+html body main .step.step-five.rust .step-head .step-tools .tool-pills a[href*="capcut.com"]:visited {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: auto !important;
+  min-width: 128px !important;
+  min-height: 45px !important;
+  padding: 10px 19px !important;
+  font-family: inherit !important;
+  font-size: 16px !important;
+  line-height: 1.3 !important;
+  font-weight: 700 !important;
+  letter-spacing: normal !important;
+  white-space: nowrap !important;
+  color: #204a6c !important;
+  background: #ffffff !important;
+  border: 1px solid #b8d9ed !important;
+  border-radius: 999px !important;
+  box-shadow: none !important;
+  text-decoration: none !important;
+}
+html body main .step.step-five.rust .step-head .step-tools .tool-pills a[href*="capcut.com"]::before,
+html body main .step.step-five.rust .step-head .step-tools .tool-pills a[href*="capcut.com"]::after {
+  content: none !important;
+  display: none !important;
+}
+html body main .step.step-five.rust .step-head .step-tools .tool-pills a[href*="capcut.com"]:hover,
+html body main .step.step-five.rust .step-head .step-tools .tool-pills a[href*="capcut.com"]:focus-visible {
+  background: #244e70 !important;
+  border-color: #244e70 !important;
+  color: #ffffff !important;
+}
+
+/* Clapperboard is real SVG markup, not a hidden ::before pseudo-element. */
+html body main .step.step-five .step-icon-3d {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: #e2f1fc !important;
+  border: 1px solid #c0deee !important;
+}
+html body main .step.step-five .step-icon-3d::before,
+html body main .step.step-five .step-icon-3d::after {
+  content: none !important;
+  display: none !important;
+}
+html body main .step.step-five .step-icon-3d svg {
+  display: block !important;
+  width: 31px !important;
+  height: 31px !important;
+  flex: 0 0 31px;
+  overflow: visible !important;
+  color: #315f82 !important;
+  stroke: #315f82 !important;
+  fill: none !important;
+}
+
+/* "Show all 20 styles" is a pale button: never turn text white on pale blue. */
+html body .styles-section .styles-toggle,
+html body .styles-section .styles-toggle:hover,
+html body .styles-section .styles-toggle:focus-visible {
+  color: #183f5d !important;
+  background: #e0f2fe !important;
+  border: 1px solid #b4d7ec !important;
+  text-shadow: none !important;
+}
+html body .styles-section .styles-toggle:hover,
+html body .styles-section .styles-toggle:focus-visible {
+  color: #123b59 !important;
+  background: #c5e4f7 !important;
+  border-color: #8fbddf !important;
+}
+
+/* Across pale step sections, links remain legible while hovering/focusing.
+   Tool pills deliberately use a DARK background if their text becomes white. */
+html body main .step .tool-pills a:hover,
+html body main .step .tool-pills a:focus-visible {
+  color: #ffffff !important;
+  background: #254d70 !important;
+  border-color: #254d70 !important;
+  text-shadow: none !important;
+}
+html body main .step .tool-pills a:not(:hover):not(:focus-visible) {
+  color: #244d70 !important;
+  background: #ffffff !important;
+  border-color: #bed9ea !important;
+}
+/* Links embedded in pale informational panels have no filled hover background. */
+html body main .step .step-tools a.inline-tool:hover,
+html body main .step .step-tools a.inline-tool:focus-visible,
+html body main .step .veoseebot-access a:hover,
+html body main .step .veoseebot-access a:focus-visible,
+html body main .step .veoseebot-choice a:hover,
+html body main .step .veoseebot-choice a:focus-visible {
+  color: #154e79 !important;
+  background: transparent !important;
+  text-decoration: underline !important;
+  text-underline-offset: 3px !important;
+  text-shadow: none !important;
+}
+html body main a:focus-visible,
+html body main button:focus-visible {
+  outline: 3px solid #68add9 !important;
+  outline-offset: 3px !important;
+}

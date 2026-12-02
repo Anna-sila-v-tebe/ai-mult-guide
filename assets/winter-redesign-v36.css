@@ -1,0 +1,168 @@
+/* AI LOCUS Winter v36: correct image placement, balanced monetization section, quiet frost label. */
+
+/* Just handwriting, never a CTA tray: the outline was inherited from final-fix-v18.css. */
+.hero-copy .frost-label {
+  display: block !important;
+  align-self: flex-start !important;
+  box-sizing: border-box !important;
+  width: fit-content !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  margin: 24px 0 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  outline: 0 !important;
+  background: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  color: #f0f9ff !important;
+  font-family: 'Segoe Script', 'Segoe Print', 'Bradley Hand', 'Comic Sans MS', cursive !important;
+  font-size: clamp(19px, 1.65vw, 25px) !important;
+  font-weight: 400 !important;
+  font-style: italic !important;
+  line-height: 1.35 !important;
+  letter-spacing: .005em !important;
+  text-transform: none !important;
+  text-shadow: 0 0 3px rgba(243,252,255,.6), 0 0 10px rgba(185,228,253,.3), 1px 1px 0 rgba(175,214,249,.2) !important;
+  overflow: visible !important;
+}
+.hero-copy .frost-label::before,
+.hero-copy .frost-label::after {
+  content: none !important;
+  display: none !important;
+}
+.frost-years { white-space: nowrap; }
+
+/* The four money cards and ONE winter picture. The image cannot force the section to an extremely tall height. */
+.money .money-layout {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.35fr) minmax(320px, .82fr) !important;
+  gap: 26px !important;
+  align-items: stretch !important;
+  overflow: visible !important;
+}
+.money .money-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 14px !important;
+  align-content: stretch !important;
+  min-width: 0 !important;
+  border: 0 !important;
+  border-top: 0 !important;
+  outline: 0 !important;
+}
+.money .money-grid article {
+  padding: 22px !important;
+  min-width: 0 !important;
+  height: auto !important;
+}
+.money .money-grid h3 {
+  font-size: clamp(18px, 1.5vw, 21px) !important;
+  line-height: 1.28 !important;
+}
+.money .money-grid p {
+  font-size: clamp(16px, 1.24vw, 18px) !important;
+  line-height: 1.54 !important;
+  overflow-wrap: normal !important;
+}
+.money .money-art {
+  display: block !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  max-height: 740px !important;
+  aspect-ratio: auto !important;
+  align-self: stretch !important;
+  object-fit: cover !important;
+  object-position: center 47% !important;
+  border: 0 !important;
+  border-radius: 24px !important;
+  box-shadow: 0 16px 38px rgba(16,44,71,.12) !important;
+}
+.money .money-layout::before,
+.money .money-layout::after,
+.money .money-grid::before,
+.money .money-grid::after {
+  display: none !important;
+  content: none !important;
+}
+
+/* The finale now holds only the course screenshots and copy, not an unrelated long portrait. */
+.finale > .section {
+  grid-template-columns: minmax(290px, 530px) minmax(0, 1fr) !important;
+  align-items: start !important;
+  gap: clamp(26px, 3vw, 46px) !important;
+}
+.finale .final-media,
+.finale .final-gallery {
+  min-width: 0 !important;
+  width: 100% !important;
+}
+
+@media (max-width: 1080px) {
+  .money .money-layout {grid-template-columns: minmax(0,1.1fr) minmax(270px,.82fr) !important; gap:18px !important;}
+  .money .money-grid article {padding:18px !important;}
+}
+@media (max-width: 800px) {
+  .money .money-layout {grid-template-columns: 1fr !important;}
+  .money .money-art {
+    height: min(65vw,540px) !important;
+    max-height: 540px !important;
+    object-position: center 42% !important;
+  }
+  .finale > .section {grid-template-columns: 1fr !important;}
+}
+@media (max-width: 580px) {
+  .hero-copy .frost-label {font-size: 19px !important; margin-top: 20px !important; line-height:1.45 !important;}
+  .money .money-grid {grid-template-columns: 1fr !important;}
+  .money .money-art {height: 440px !important; max-height: 440px !important; object-position: center 43% !important;}
+}
+@media (prefers-reduced-motion: reduce) {
+  .snowfall-layer { animation: none !important; }
+}
+/* Keep monetization copy comfortably wide, not four tall narrow newspaper columns. */
+.money .money-layout {
+  grid-template-columns: minmax(0, 1.48fr) minmax(320px, .82fr) !important;
+}
+.money .money-grid {
+  grid-template-columns: minmax(0, 1fr) !important;
+  grid-auto-rows: auto !important;
+}
+.money .money-grid article {
+  display: grid !important;
+  grid-template-columns: 44px minmax(0, 1fr) !important;
+  grid-template-rows: auto 1fr !important;
+  column-gap: 18px !important;
+  row-gap: 6px !important;
+  align-content: start !important;
+  justify-content: start !important;
+  padding: 19px 21px !important;
+}
+.money .money-grid article > b {
+  grid-column: 1 !important;
+  grid-row: 1 / span 2 !important;
+  margin: 1px 0 0 !important;
+}
+.money .money-grid article > h3 {
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+  margin: 0 !important;
+}
+.money .money-grid article > p {
+  grid-column: 2 !important;
+  grid-row: 2 !important;
+  margin: 0 !important;
+  align-self: start !important;
+}
+@media (max-width: 1080px) {
+  .money .money-layout {grid-template-columns: minmax(0,1.25fr) minmax(270px,.82fr) !important;}
+}
+@media (max-width: 800px) {
+  .money .money-layout {grid-template-columns: 1fr !important;}
+}
+@media (max-width: 580px) {
+  .money .money-grid article {grid-template-columns: 38px minmax(0,1fr) !important; padding: 17px 15px !important; column-gap:12px !important;}
+  .money .money-grid article > b {width:36px !important;height:36px !important;}
+}

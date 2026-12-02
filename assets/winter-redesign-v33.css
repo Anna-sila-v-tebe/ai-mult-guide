@@ -1,0 +1,240 @@
+/* Winter redesign v33: stronger snowfall, screenshot-based final block, readability fixes */
+html {
+  background: #0f2742;
+}
+body {
+  position: relative;
+  min-height: 100%;
+  background:
+    radial-gradient(circle at 20% 10%, rgba(255,255,255,.08) 0 2px, transparent 2.4px) 0 0/140px 140px,
+    radial-gradient(circle at 80% 15%, rgba(255,255,255,.12) 0 2.4px, transparent 2.8px) 0 0/180px 180px,
+    radial-gradient(circle at 40% 70%, rgba(255,255,255,.10) 0 1.8px, transparent 2.2px) 0 0/120px 120px,
+    linear-gradient(180deg, #13395d 0%, #123451 16%, #102a43 38%, #123856 64%, #0e2440 100%) !important;
+  overflow-x: hidden;
+}
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+body::before {
+  background-image: 
+    url('winter-flakes-light.svg'),
+    radial-gradient(circle, rgba(255,255,255,.9) 0 1.2px, transparent 1.3px),
+    radial-gradient(circle, rgba(255,255,255,.75) 0 1.8px, transparent 1.95px),
+    radial-gradient(circle, rgba(230,243,255,.85) 0 2.8px, transparent 3px);
+  background-repeat: repeat;
+  background-position: center top, 0 0, 45px 55px, 110px 20px;
+  background-size: 520px auto, 115px 115px, 170px 170px, 220px 220px;
+  opacity: .6;
+}
+body::after {
+  background-image:
+    radial-gradient(circle at 12% 8%, rgba(255,255,255,.42) 0 2px, transparent 2.2px),
+    radial-gradient(circle at 78% 12%, rgba(255,255,255,.32) 0 3px, transparent 3.3px),
+    radial-gradient(circle at 32% 36%, rgba(255,255,255,.32) 0 1.5px, transparent 1.8px),
+    radial-gradient(circle at 70% 54%, rgba(255,255,255,.26) 0 2px, transparent 2.2px),
+    radial-gradient(circle at 18% 84%, rgba(255,255,255,.28) 0 2.6px, transparent 2.9px),
+    radial-gradient(circle at 84% 78%, rgba(255,255,255,.28) 0 1.8px, transparent 2.1px);
+  opacity: .65;
+}
+main, header, section, footer {
+  position: relative;
+  z-index: 1;
+}
+
+/* Guide label: no frame, frosty handwritten feel */
+a.guide-badge,
+a.guide-badge:hover,
+a.guide-badge:focus-visible {
+  display: inline-block !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  max-width: fit-content !important;
+  color: #f5fbff !important;
+  text-decoration: none !important;
+}
+a.guide-badge::before,
+a.guide-badge::after {
+  display: none !important;
+}
+a.guide-badge small {
+  display: inline-block;
+  font-size: 39px !important;
+  line-height: 1.04 !important;
+  font-family: "Brush Script MT", "Segoe Script", "Comic Sans MS", cursive !important;
+  font-style: italic;
+  font-weight: 500 !important;
+  letter-spacing: .02em !important;
+  color: #f5fbff !important;
+  text-shadow:
+    0 0 0 rgba(255,255,255,0),
+    0 0 10px rgba(215,236,255,.18),
+    0 0 20px rgba(168,210,255,.16),
+    1px 1px 0 rgba(210,236,255,.28);
+}
+.hero .lead {
+  max-width: 720px;
+}
+
+/* Improve all dark-section readability */
+.styles-reading > p,
+.styles-reading .style-choice,
+.finale .course-card,
+.finale .final-copy,
+.warning {
+  backdrop-filter: blur(2px);
+}
+.styles-reading .style-choice {
+  background: rgba(9, 34, 58, .72) !important;
+  border: 1px solid rgba(214, 235, 251, .22) !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.08), 0 14px 30px rgba(6, 18, 32, .18) !important;
+}
+.styles-reading .style-choice p {
+  color: #f2f9ff !important;
+}
+.style-choice b {
+  color: #80c4ff !important;
+}
+.style-choice span:last-child {
+  color: #f2f9ff !important;
+}
+
+/* Storyboard: remove clipping / strange cropping */
+.storyboard {
+  align-items: stretch !important;
+  overflow: visible !important;
+  min-height: 0 !important;
+}
+.storyboard > div:first-child {
+  height: auto !important;
+  overflow: visible !important;
+}
+.storyboard ol,
+.storyboard li,
+.storyboard p {
+  overflow: visible !important;
+}
+.story-visual.story-left,
+.story-visual.story-right {
+  min-height: 520px !important;
+}
+
+/* Montage weird white pill / hidden text */
+.step-five .step-head,
+.step-five .step-title,
+.step-five .step-tools {
+  position: relative;
+  z-index: 2;
+}
+.step-five .step-head::before,
+.step-five .step-head::after,
+.step-five .step-title::before,
+.step-five .step-title::after,
+.step-five .step-tools::before,
+.step-five .step-tools::after,
+.montage-video::after,
+.montage-poster,
+.step-five .step-icon-3d::before,
+.step-five .step-icon-3d::after {
+  display: none !important;
+  content: none !important;
+}
+.step-five .step-head {
+  gap: 22px !important;
+}
+.step-five .step-title h2,
+.step-five .step-title .kicker,
+.step-five .tool-pills a {
+  position: relative;
+  z-index: 3;
+}
+
+/* Final block switched from video to screenshots */
+.finale > .section {
+  align-items: start !important;
+}
+.final-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: min(100%, 600px);
+}
+.course-shot {
+  margin: 0;
+  background: rgba(255,255,255,.08);
+  border-radius: 28px;
+  padding: 10px;
+  border: 1px solid rgba(213,232,247,.28);
+  box-shadow: 0 18px 45px rgba(5, 15, 29, .2);
+}
+.course-shot img {
+  display: block;
+  width: 100%;
+  border-radius: 22px;
+}
+.final-gallery-mobile {
+  display: none;
+}
+.finale .course-card {
+  background: rgba(240, 248, 253, .96) !important;
+}
+.finale .course-card p {
+  color: #4d6985 !important;
+}
+.finale .final-lead {
+  color: #edf7ff !important;
+}
+
+/* Remove frame around the guide label / keep other badges clean */
+.hero-copy .season-line,
+.hero-copy .season-line span {
+  color: #dceefd !important;
+}
+
+/* Give sections more visible snowflake overlay */
+.hero::before,
+.styles-section::before,
+.finale::before {
+  opacity: .5 !important;
+}
+
+/* Mobile tweaks */
+@media (max-width: 900px) {
+  a.guide-badge small {
+    font-size: 28px !important;
+  }
+  .final-gallery {
+    display: none;
+  }
+  .final-gallery-mobile {
+    display: flex;
+    margin-top: 18px;
+  }
+  .course-shot {
+    border-radius: 20px;
+    padding: 8px;
+  }
+  .course-shot img {
+    border-radius: 14px;
+  }
+}
+@media (max-width: 640px) {
+  body::before {
+    opacity: .72;
+  }
+  a.guide-badge small {
+    font-size: 23px !important;
+    line-height: 1.08 !important;
+  }
+  .story-visual.story-left,
+  .story-visual.story-right {
+    min-height: 320px !important;
+  }
+}

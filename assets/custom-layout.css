@@ -1,0 +1,180 @@
+
+/* =====================================
+   AI LOCUS — РАСПОЛОЖЕНИЕ ИЛЛЮСТРАЦИЙ
+   ===================================== */
+
+/* Первое изображение — рядом с блоком
+   «Что указать в запросе» */
+
+.what {
+    display: block !important;
+}
+
+.what img {
+    display: block !important;
+}
+
+/* Второе изображение — блок раскадровки */
+
+.scenario-grid > div[aria-label^="Яркая карандашная раскадровка"] {
+    display: block !important;
+    width: 100% !important;
+    min-height: 450px !important;
+    height: 450px !important;
+    border-radius: 18px !important;
+    background-image: url("../images/scene-1.png") !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+}
+
+/* Адаптация для телефонов */
+
+@media (max-width: 768px) {
+    .what {
+        grid-template-columns: 1fr !important;
+    }
+
+    .what h3,
+    .what .checks,
+    .what-image {
+        grid-column: 1 !important;
+        grid-row: auto !important;
+    }
+
+    .what-image {
+        max-width: 100% !important;
+    }
+}
+/* Уменьшаем ширину светлых секций */
+.section {
+    max-width: 1080px !important;
+}
+/* Уменьшаем первый экран, открывая снежные поля */
+@media (min-width: 769px) {
+    .hero {
+        width: calc(100% - 200px) !important;
+        max-width: 1320px !important;
+        box-sizing: border-box !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+/* Сужаем остальные большие синие панели */
+@media (min-width: 769px) {
+    .styles-section,
+    .finale,
+    footer {
+        width: calc(100% - 200px) !important;
+        box-sizing: border-box !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+
+/* =====================================
+   КАРУСЕЛЬ МОДУЛЕЙ КУРСА
+===================================== */
+
+/* Обложка остаётся отдельной карточкой */
+.final-gallery {
+  display: block !important;
+  margin-bottom: 20px;
+}
+
+.final-gallery .course-shot {
+  width: 100%;
+  margin: 0;
+}
+
+/* Горизонтальная карусель четырёх модулей */
+.module-carousel {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  align-items: stretch;
+  gap: 14px;
+
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  padding: 5px 3px 16px;
+
+  scroll-snap-type: x mandatory;
+  margin-top: 40px;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+
+/* Каждая карточка */
+.module-carousel .course-shot {
+  flex: 0 0 82%;
+  min-width: 0;
+  margin: 0;
+  scroll-snap-align: start;
+}
+
+/* Кнопка с изображением */
+.module-carousel .shot-button {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+/* Само изображение */
+.module-carousel .course-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
+
+/* Подписи */
+.module-carousel figcaption {
+  padding-top: 9px;
+  text-align: center;
+}
+
+/* На телефоне карточки немного шире */
+@media (max-width: 680px) {
+  .module-carousel .course-shot {
+    flex-basis: 88%;
+  }
+}
+.final-question-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 52px;
+  padding: 14px 24px;
+  border-radius: 16px;
+  background: rgba(239,247,255,.12);
+  color: #dfeefd;
+  font-weight: 500;
+  font-size: 15px;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(20, 50, 90, 0.16);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+.final-question-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(20, 50, 90, 0.22);
+}
+
+
+/* Local MP4 examples: keep the existing vertical video frame and enable native playback controls. */
+.video-shell video {
+    display: block;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: 0;
+}

@@ -1,0 +1,260 @@
+:root {
+  --v25-pink: #ff2970;
+  --v25-orange: #ff905a;
+  --v25-ink: #171713;
+}
+
+/* A small hand-painted maple leaf belongs to the autumn label, not elsewhere. */
+.hero-copy {
+  position: relative !important;
+}
+
+.season-line {
+  position: relative !important;
+  z-index: 2 !important;
+  padding-right: 48px !important;
+}
+
+.season-maple {
+  position: absolute !important;
+  z-index: 3 !important;
+  top: -22px !important;
+  right: -38px !important;
+  width: 72px !important;
+  height: 72px !important;
+  object-fit: contain !important;
+  pointer-events: none !important;
+  transform: rotate(12deg) !important;
+}
+
+/* Step numbers: complete, unbroken circles. */
+.step-badge,
+.step.olive .step-badge,
+.step.rust .step-badge,
+.step-five .step-badge,
+.step.rust:last-of-type .step-badge {
+  width: 68px !important;
+  height: 68px !important;
+  min-width: 68px !important;
+  min-height: 68px !important;
+  padding: 0 !important;
+  color: var(--v25-ink) !important;
+  background: transparent !important;
+  background-image: none !important;
+  border: 2px solid var(--v25-pink) !important;
+  border-radius: 50% !important;
+  clip-path: none !important;
+  box-shadow: none !important;
+  filter: none !important;
+  overflow: visible !important;
+  transform: none !important;
+}
+
+.step-badge::before,
+.step-badge::after {
+  content: none !important;
+  display: none !important;
+}
+
+.step-badge small,
+.step-badge strong,
+.step.olive .step-badge small,
+.step.olive .step-badge strong,
+.step.rust .step-badge small,
+.step.rust .step-badge strong {
+  color: var(--v25-ink) !important;
+  font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive !important;
+}
+
+/* These are decorative 3D objects like the reference, not UI icons in boxes. */
+.step-head {
+  grid-template-columns: 68px 76px minmax(220px, 1fr) minmax(280px, .82fr) !important;
+  grid-template-areas: "badge icon title tools" !important;
+  align-items: center !important;
+  column-gap: 16px !important;
+  row-gap: 12px !important;
+}
+
+.step-badge { grid-area: badge !important; }
+.step-icon-3d { grid-area: icon !important; }
+.step-title { grid-area: title !important; }
+.step-tools { grid-area: tools !important; }
+
+.step-icon-3d,
+.step-icon-3d.icon-0,
+.step-icon-3d.icon-1,
+.step-icon-3d.icon-2,
+.step-icon-3d.icon-3,
+.step-icon-3d.icon-4 {
+  align-self: center !important;
+  justify-self: center !important;
+  width: 72px !important;
+  height: 72px !important;
+  padding: 0 !important;
+  background-color: transparent !important;
+  background-image: url("../images/step-objects-v25.png") !important;
+  background-repeat: no-repeat !important;
+  background-size: 500% auto !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  filter: none !important;
+  overflow: visible !important;
+}
+
+.step-icon-3d.icon-0 { background-position: 0% 50% !important; }
+.step-icon-3d.icon-1 { background-position: 25% 50% !important; }
+.step-icon-3d.icon-2 { background-position: 50% 50% !important; }
+.step-icon-3d.icon-3 { background-position: 75% 50% !important; }
+.step-icon-3d.icon-4 { background-position: 100% 50% !important; }
+
+.step-icon-3d::before,
+.step-icon-3d::after {
+  content: none !important;
+  display: none !important;
+}
+
+/* The Step 1 picture is one continuous 1990s hand-drawn animation scene. */
+.story-visual.story-right {
+  min-height: 620px !important;
+  background-color: transparent !important;
+  background-image: url("../images/scene-1.png") !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  background-size: cover !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Hover contrast: no green labels. Standard controls are black with white text. */
+.topbar .mini-cta:hover,
+.topbar .mini-cta:focus-visible,
+.styles-toggle:hover,
+.styles-toggle:focus-visible,
+.tool-pills a:hover,
+.tool-pills a:focus-visible,
+.step .tool-pills a:hover,
+.step .tool-pills a:focus-visible,
+.step.rust .tool-pills a:hover,
+.step.rust .tool-pills a:focus-visible,
+.step.olive .tool-pills a:hover,
+.step.olive .tool-pills a:focus-visible {
+  color: #fff !important;
+  background: var(--v25-ink) !important;
+  border-color: var(--v25-ink) !important;
+}
+
+.topbar .mini-cta:hover svg,
+.topbar .mini-cta:focus-visible svg {
+  fill: #fff !important;
+}
+
+.step.rust .inline-tool:hover,
+.step.rust .inline-tool:focus-visible,
+.step.olive .inline-tool:hover,
+.step.olive .inline-tool:focus-visible,
+.styles-section .inline-tool:hover,
+.styles-section .inline-tool:focus-visible {
+  color: #fff !important;
+}
+
+/* The final @ailocus control is the deliberate exception: white on hover. */
+.finale .button.telegram:hover,
+.finale .button.telegram:focus-visible {
+  color: var(--v25-ink) !important;
+  background: #fff !important;
+  border-color: #fff !important;
+  box-shadow: none !important;
+}
+
+.finale .button.telegram:hover svg,
+.finale .button.telegram:focus-visible svg {
+  fill: var(--v25-ink) !important;
+}
+
+@media (max-width: 980px) {
+  .step-head {
+    grid-template-columns: 64px 68px minmax(0, 1fr) !important;
+    grid-template-areas:
+      "badge icon title"
+      "tools tools tools" !important;
+  }
+
+  .step-tools {
+    max-width: none !important;
+  }
+}
+
+@media (max-width: 760px) {
+  .season-maple {
+    top: -16px !important;
+    right: -26px !important;
+    width: 56px !important;
+    height: 56px !important;
+  }
+
+  .step-head {
+    grid-template-columns: 58px 58px minmax(0, 1fr) !important;
+    column-gap: 10px !important;
+  }
+
+  .step-badge,
+  .step.olive .step-badge,
+  .step.rust .step-badge {
+    width: 58px !important;
+    height: 58px !important;
+    min-width: 58px !important;
+    min-height: 58px !important;
+  }
+
+  .step-icon-3d,
+  .step-icon-3d.icon-0,
+  .step-icon-3d.icon-1,
+  .step-icon-3d.icon-2,
+  .step-icon-3d.icon-3,
+  .step-icon-3d.icon-4 {
+    width: 56px !important;
+    height: 56px !important;
+  }
+
+  .story-visual.story-right {
+    min-height: 520px !important;
+  }
+}
+
+@media (max-width: 420px) {
+  .step-head {
+    grid-template-columns: 54px 52px minmax(0, 1fr) !important;
+  }
+
+  .step-badge,
+  .step.olive .step-badge,
+  .step.rust .step-badge {
+    width: 54px !important;
+    height: 54px !important;
+    min-width: 54px !important;
+    min-height: 54px !important;
+  }
+
+  .step-icon-3d,
+  .step-icon-3d.icon-0,
+  .step-icon-3d.icon-1,
+  .step-icon-3d.icon-2,
+  .step-icon-3d.icon-3,
+  .step-icon-3d.icon-4 {
+    width: 50px !important;
+    height: 50px !important;
+  }
+}
+
+
+/* Local replacement for the introductory video */
+.hero-video .video-shell video.hero-local-video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: 0;
+  border-radius: inherit;
+}

@@ -1,0 +1,32 @@
+html {
+  scroll-behavior: smooth;
+}
+
+a.guide-badge {
+  cursor: pointer !important;
+  text-decoration: none !important;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease !important;
+}
+
+a.guide-badge small {
+  color: inherit !important;
+  transition: color 0.2s ease !important;
+}
+
+a.guide-badge:hover,
+a.guide-badge:focus-visible {
+  color: #fff !important;
+  background: #171713 !important;
+  background-image: none !important;
+  border-color: #171713 !important;
+}
+
+a.guide-badge:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+.step-four a:hover,
+.step-four a:focus-visible {
+  color: #ff8a55 !important;
+}

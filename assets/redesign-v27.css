@@ -1,0 +1,86 @@
+:root {
+  --v27-pink: #ff2970;
+}
+
+/* Final copy: one type size and rhythm; only the course paragraphs are pink. */
+.final-copy > p:not(.kicker):not(.subscribe-line),
+.final-copy > p.course-note:not(.kicker):not(.subscribe-line) {
+  font-family: inherit !important;
+  font-size: 18px !important;
+  line-height: 1.55 !important;
+}
+
+.final-copy > p:not(.course-note):not(.kicker):not(.subscribe-line) {
+  color: #fff !important;
+  font-weight: 400 !important;
+}
+
+.final-copy > p.course-note:not(.kicker):not(.subscribe-line) {
+  color: var(--v27-pink) !important;
+  font-weight: 600 !important;
+}
+
+.final-copy .course-note a,
+.final-copy .course-note a:hover,
+.final-copy .course-note a:focus-visible {
+  color: #fff !important;
+  font-size: inherit !important;
+  font-weight: 600 !important;
+}
+
+/* Six small editorial drawings replace the flat interface pictograms. */
+.context-icon,
+.style-choice .context-icon,
+.benefit-grid .context-icon {
+  flex: 0 0 auto !important;
+  padding: 0 !important;
+  background-color: transparent !important;
+  background-image: url("../images/landing-mini-illustrations-v27.png") !important;
+  background-repeat: no-repeat !important;
+  background-size: 300% 200% !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  filter: none !important;
+}
+
+.context-icon::before,
+.context-icon::after {
+  content: none !important;
+  display: none !important;
+}
+
+.benefit-grid .context-icon {
+  width: 58px !important;
+  height: 58px !important;
+  margin: 0 0 12px !important;
+}
+
+.style-choice .context-icon {
+  width: 50px !important;
+  height: 50px !important;
+}
+
+.context-0 { background-position: 0% 0% !important; }
+.context-1 { background-position: 50% 0% !important; }
+.context-2 { background-position: 100% 0% !important; }
+.context-3 { background-position: 0% 100% !important; }
+.context-4 { background-position: 50% 100% !important; }
+.context-5 { background-position: 100% 100% !important; }
+
+@media (max-width: 760px) {
+  .final-copy > p:not(.kicker):not(.subscribe-line),
+  .final-copy > p.course-note:not(.kicker):not(.subscribe-line) {
+    font-size: 17px !important;
+  }
+
+  .benefit-grid .context-icon {
+    width: 54px !important;
+    height: 54px !important;
+  }
+
+  .style-choice .context-icon {
+    width: 46px !important;
+    height: 46px !important;
+  }
+}
